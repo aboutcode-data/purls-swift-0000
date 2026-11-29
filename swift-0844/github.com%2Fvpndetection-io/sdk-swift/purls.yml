@@ -61,3 +61,4 @@
 - pkg:swift/github.com/vpndetection-io/sdk-swift@v5.3.1
 - pkg:swift/github.com/vpndetection-io/sdk-swift@v5.4.0
 - pkg:swift/github.com/vpndetection-io/sdk-swift@v5.5.0
+- pkg:swift/github.com/vpndetection-io/sdk-swift@v6.0.0
