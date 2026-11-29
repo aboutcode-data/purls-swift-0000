@@ -3912,6 +3912,7 @@
 - pkg:swift/github.com/tuist/tuist@runner-image%400.70.1
 - pkg:swift/github.com/tuist/tuist@runner-image%400.70.2
 - pkg:swift/github.com/tuist/tuist@runner-image%400.71.0
+- pkg:swift/github.com/tuist/tuist@runner-image%400.72.0
 - pkg:swift/github.com/tuist/tuist@runner-image%400.8.0
 - pkg:swift/github.com/tuist/tuist@runner-image%400.8.1
 - pkg:swift/github.com/tuist/tuist@runner-image%400.8.2
@@ -6053,6 +6054,7 @@
 - pkg:swift/github.com/tuist/tuist@server%401.360.0-canary.181
 - pkg:swift/github.com/tuist/tuist@server%401.360.0-canary.182
 - pkg:swift/github.com/tuist/tuist@server%401.360.0-canary.183
+- pkg:swift/github.com/tuist/tuist@server%401.360.0-canary.184
 - pkg:swift/github.com/tuist/tuist@server%401.360.0-canary.19
 - pkg:swift/github.com/tuist/tuist@server%401.360.0-canary.2
 - pkg:swift/github.com/tuist/tuist@server%401.360.0-canary.20
