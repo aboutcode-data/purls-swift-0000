@@ -20,3 +20,7 @@
 - pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@v0.8.4
 - pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@v0.8.5
 - pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@v0.9
+- pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v1
+- pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v2
+- pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v3
+- pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v4
