@@ -118,6 +118,8 @@
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.17.0
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.17.1
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.18.1
+- pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.19.0
+- pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.19.1
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.2.0
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.3.0
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.4.0
@@ -133,3 +135,5 @@
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.8.1
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.8.2
 - pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@2.9.0
+- pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@mac-broker-automation-source-20261119
+- pkg:swift/github.com/AzureAD/microsoft-authentication-library-for-objc@mac-broker-automation-source-20261119%5E%7B%7D
