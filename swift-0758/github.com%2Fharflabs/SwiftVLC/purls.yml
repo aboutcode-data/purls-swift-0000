@@ -1,3 +1,4 @@
+- pkg:swift/github.com/harflabs/SwiftVLC@swiftvlc-candidate-v1.1.0-rc.2-9cc21712dbb19c0f0f832fbd2ee1bd52d7bcf4ac
 - pkg:swift/github.com/harflabs/SwiftVLC@v0.1.0
 - pkg:swift/github.com/harflabs/SwiftVLC@v0.10.0
 - pkg:swift/github.com/harflabs/SwiftVLC@v0.10.1
@@ -29,3 +30,4 @@
 - pkg:swift/github.com/harflabs/SwiftVLC@v1.1.0-beta.8
 - pkg:swift/github.com/harflabs/SwiftVLC@v1.1.0-beta.9
 - pkg:swift/github.com/harflabs/SwiftVLC@v1.1.0-rc.1
+- pkg:swift/github.com/harflabs/SwiftVLC@v1.1.0-rc.2
