@@ -126,10 +126,14 @@
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.35.2%5E%7B%7D
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.35.3
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.35.3%5E%7B%7D
+- pkg:swift/github.com/mapbox/mapbox-maps-ios@11.35.4
+- pkg:swift/github.com/mapbox/mapbox-maps-ios@11.35.4%5E%7B%7D
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.36.0
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.36.0%5E%7B%7D
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.36.0-rc.1
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.36.0-rc.1%5E%7B%7D
+- pkg:swift/github.com/mapbox/mapbox-maps-ios@11.36.1
+- pkg:swift/github.com/mapbox/mapbox-maps-ios@11.36.1%5E%7B%7D
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.37.0-rc.1
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@11.37.0-rc.1%5E%7B%7D
 - pkg:swift/github.com/mapbox/mapbox-maps-ios@main-broken-subtree
