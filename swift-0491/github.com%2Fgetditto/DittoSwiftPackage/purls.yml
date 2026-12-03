@@ -193,6 +193,7 @@
 - pkg:swift/github.com/getditto/DittoSwiftPackage@4.14.7-preview.2
 - pkg:swift/github.com/getditto/DittoSwiftPackage@4.14.7-rc.1
 - pkg:swift/github.com/getditto/DittoSwiftPackage@4.14.8-preview-2
+- pkg:swift/github.com/getditto/DittoSwiftPackage@4.14.8-rc.1
 - pkg:swift/github.com/getditto/DittoSwiftPackage@4.15.0-experimental-b6835ba.0
 - pkg:swift/github.com/getditto/DittoSwiftPackage@4.15.0-experimental-kotlin17.1
 - pkg:swift/github.com/getditto/DittoSwiftPackage@4.15.0-experimental-rkyv-20251215-1
@@ -431,5 +432,7 @@
 - pkg:swift/github.com/getditto/DittoSwiftPackage@5.3.0-experimental-xcode263.3
 - pkg:swift/github.com/getditto/DittoSwiftPackage@5.3.0-rc.1
 - pkg:swift/github.com/getditto/DittoSwiftPackage@5.3.0-rc.2
+- pkg:swift/github.com/getditto/DittoSwiftPackage@5.3.0-rc.3
+- pkg:swift/github.com/getditto/DittoSwiftPackage@5.3.0-rc.4
 - pkg:swift/github.com/getditto/DittoSwiftPackage@5.4.0-dev-weekly.20261129.3410
 - pkg:swift/github.com/getditto/DittoSwiftPackage@ckage-publish-4.1
