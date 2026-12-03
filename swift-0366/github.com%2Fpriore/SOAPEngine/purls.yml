@@ -1,5 +1,6 @@
 - pkg:swift/github.com/priore/SOAPEngine@1.43.0
 - pkg:swift/github.com/priore/SOAPEngine@1.45
+- pkg:swift/github.com/priore/SOAPEngine@2.0.0-beta.1
 - pkg:swift/github.com/priore/SOAPEngine@v.1.4.3
 - pkg:swift/github.com/priore/SOAPEngine@v.1.40.4
 - pkg:swift/github.com/priore/SOAPEngine@v1.19.0
