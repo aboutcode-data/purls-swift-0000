@@ -1,5 +1,11 @@
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.1.0
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.1.0%5E%7B%7D
+- pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.10.100
+- pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.10.100%5E%7B%7D
+- pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.10.101
+- pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.10.101%5E%7B%7D
+- pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.10.102
+- pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.10.102%5E%7B%7D
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.2.0
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.2.0%5E%7B%7D
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOObjCSection@0.3.0
