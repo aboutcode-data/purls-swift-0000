@@ -33,6 +33,8 @@
 - pkg:swift/github.com/zegolibrary/express-video-ios@3.24.0
 - pkg:swift/github.com/zegolibrary/express-video-ios@3.24.1
 - pkg:swift/github.com/zegolibrary/express-video-ios@3.25.0
+- pkg:swift/github.com/zegolibrary/express-video-ios@3.25.2
+- pkg:swift/github.com/zegolibrary/express-video-ios@3.25.2-private.52796
 - pkg:swift/github.com/zegolibrary/express-video-ios@3.3.0
 - pkg:swift/github.com/zegolibrary/express-video-ios@3.4.0
 - pkg:swift/github.com/zegolibrary/express-video-ios@3.4.1
