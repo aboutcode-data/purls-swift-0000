@@ -86,6 +86,12 @@
 - pkg:swift/github.com/wabiverse/swift-usd@v26.11.1
 - pkg:swift/github.com/wabiverse/swift-usd@v26.11.2
 - pkg:swift/github.com/wabiverse/swift-usd@v26.11.3
+- pkg:swift/github.com/wabiverse/swift-usd@v26.11.4
+- pkg:swift/github.com/wabiverse/swift-usd@v26.11.4%5E%7B%7D
+- pkg:swift/github.com/wabiverse/swift-usd@v26.11.5
+- pkg:swift/github.com/wabiverse/swift-usd@v26.11.5%5E%7B%7D
+- pkg:swift/github.com/wabiverse/swift-usd@v26.11.6
+- pkg:swift/github.com/wabiverse/swift-usd@v26.11.6%5E%7B%7D
 - pkg:swift/github.com/wabiverse/swift-usd@v26.5.1
 - pkg:swift/github.com/wabiverse/swift-usd@v26.5.2
 - pkg:swift/github.com/wabiverse/swift-usd@v26.5.2-beta.1
