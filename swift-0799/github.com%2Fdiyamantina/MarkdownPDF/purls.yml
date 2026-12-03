@@ -48,3 +48,5 @@
 - pkg:swift/github.com/diyamantina/MarkdownPDF@0.7.0%5E%7B%7D
 - pkg:swift/github.com/diyamantina/MarkdownPDF@0.8.0
 - pkg:swift/github.com/diyamantina/MarkdownPDF@0.9.0
+- pkg:swift/github.com/diyamantina/MarkdownPDF@verified/math-italic-2026-12-03
+- pkg:swift/github.com/diyamantina/MarkdownPDF@verified/math-italic-2026-12-03%5E%7B%7D
