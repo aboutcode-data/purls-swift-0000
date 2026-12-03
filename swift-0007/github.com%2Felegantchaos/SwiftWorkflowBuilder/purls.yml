@@ -43,3 +43,5 @@
 - pkg:swift/github.com/elegantchaos/SwiftWorkflowBuilder@v2.2.6
 - pkg:swift/github.com/elegantchaos/SwiftWorkflowBuilder@v3.0.0
 - pkg:swift/github.com/elegantchaos/SwiftWorkflowBuilder@v3.0.1
+- pkg:swift/github.com/elegantchaos/SwiftWorkflowBuilder@v3.0.2
+- pkg:swift/github.com/elegantchaos/SwiftWorkflowBuilder@v3.0.3
