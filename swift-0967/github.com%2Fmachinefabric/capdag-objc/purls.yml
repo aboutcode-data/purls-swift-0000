@@ -110,3 +110,5 @@
 - pkg:swift/github.com/machinefabric/capdag-objc@v1.739.0%5E%7B%7D
 - pkg:swift/github.com/machinefabric/capdag-objc@v1.748.90
 - pkg:swift/github.com/machinefabric/capdag-objc@v1.748.90%5E%7B%7D
+- pkg:swift/github.com/machinefabric/capdag-objc@v1.763.194
+- pkg:swift/github.com/machinefabric/capdag-objc@v1.763.194%5E%7B%7D

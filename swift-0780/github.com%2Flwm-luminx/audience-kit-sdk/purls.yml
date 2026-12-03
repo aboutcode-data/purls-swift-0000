@@ -7,6 +7,11 @@
 - pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.106.0
 - pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.107.0
 - pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.108.0
+- pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.124.0
+- pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.125.0
+- pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.126.0
+- pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.127.0
+- pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.128.0
 - pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.24.0
 - pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.25.0
 - pkg:swift/github.com/lwm-luminx/audience-kit-sdk@0.25.1
