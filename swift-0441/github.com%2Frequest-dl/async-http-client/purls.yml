@@ -22,3 +22,4 @@
 - pkg:swift/github.com/request-dl/async-http-client@1.42.3
 - pkg:swift/github.com/request-dl/async-http-client@1.42.4
 - pkg:swift/github.com/request-dl/async-http-client@1.42.5
+- pkg:swift/github.com/request-dl/async-http-client@1.43.0
