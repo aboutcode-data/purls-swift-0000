@@ -2,3 +2,7 @@
 - pkg:swift/github.com/maplibre/maplibre-native-ffi-distribution@v0.202610.3%5E%7B%7D
 - pkg:swift/github.com/maplibre/maplibre-native-ffi-distribution@v0.202611.0
 - pkg:swift/github.com/maplibre/maplibre-native-ffi-distribution@v0.202611.0%5E%7B%7D
+- pkg:swift/github.com/maplibre/maplibre-native-ffi-distribution@v0.202612.0
+- pkg:swift/github.com/maplibre/maplibre-native-ffi-distribution@v0.202612.0%5E%7B%7D
+- pkg:swift/github.com/maplibre/maplibre-native-ffi-distribution@v0.202612.1
+- pkg:swift/github.com/maplibre/maplibre-native-ffi-distribution@v0.202612.1%5E%7B%7D
