@@ -51,6 +51,8 @@
 - pkg:swift/github.com/regulaforensics/DocumentReaderOCRRFID-Swift-Package@9.11.21944-rc
 - pkg:swift/github.com/regulaforensics/DocumentReaderOCRRFID-Swift-Package@9.11.21966-rc
 - pkg:swift/github.com/regulaforensics/DocumentReaderOCRRFID-Swift-Package@9.11.21991-rc
+- pkg:swift/github.com/regulaforensics/DocumentReaderOCRRFID-Swift-Package@9.11.22011-rc
+- pkg:swift/github.com/regulaforensics/DocumentReaderOCRRFID-Swift-Package@9.11.22031-rc
 - pkg:swift/github.com/regulaforensics/DocumentReaderOCRRFID-Swift-Package@9.2.16334
 - pkg:swift/github.com/regulaforensics/DocumentReaderOCRRFID-Swift-Package@9.3.16986
 - pkg:swift/github.com/regulaforensics/DocumentReaderOCRRFID-Swift-Package@9.4.17651
