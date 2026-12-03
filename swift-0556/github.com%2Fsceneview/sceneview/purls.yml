@@ -318,5 +318,7 @@
 - pkg:swift/github.com/sceneview/sceneview@v4.77.0%5E%7B%7D
 - pkg:swift/github.com/sceneview/sceneview@v4.78.0
 - pkg:swift/github.com/sceneview/sceneview@v4.78.0%5E%7B%7D
+- pkg:swift/github.com/sceneview/sceneview@v4.79.0
+- pkg:swift/github.com/sceneview/sceneview@v4.79.0%5E%7B%7D
 - pkg:swift/github.com/sceneview/sceneview@v4.8.0
 - pkg:swift/github.com/sceneview/sceneview@v4.9.0
