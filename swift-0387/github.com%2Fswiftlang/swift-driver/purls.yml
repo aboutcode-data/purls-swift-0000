@@ -1304,6 +1304,8 @@
 - pkg:swift/github.com/swiftlang/swift-driver@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-09-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-driver@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-19-a
 - pkg:swift/github.com/swiftlang/swift-driver@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-19-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-driver@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-30-a
+- pkg:swift/github.com/swiftlang/swift-driver@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-11-30-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2020-10-24-a
 - pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2020-10-27-a
 - pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2020-10-27-a%5E%7B%7D
@@ -2689,3 +2691,7 @@
 - pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2026-11-26-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2026-11-29-a
 - pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2026-11-29-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2026-11-30-a
+- pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2026-11-30-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a
+- pkg:swift/github.com/swiftlang/swift-driver@swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a%5E%7B%7D
