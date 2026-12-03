@@ -77,6 +77,7 @@
 - pkg:swift/github.com/measure-sh/measure@ios-v0.16.0
 - pkg:swift/github.com/measure-sh/measure@ios-v0.17.0
 - pkg:swift/github.com/measure-sh/measure@ios-v0.18.0
+- pkg:swift/github.com/measure-sh/measure@ios-v0.19.0
 - pkg:swift/github.com/measure-sh/measure@ios-v0.2.0
 - pkg:swift/github.com/measure-sh/measure@ios-v0.3.0
 - pkg:swift/github.com/measure-sh/measure@ios-v0.3.1
@@ -120,6 +121,7 @@
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.1.1%5E%7B%7D
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.1.2
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.1.2%5E%7B%7D
+- pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.10.0
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.2.0
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.2.1
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.3.0
@@ -132,6 +134,7 @@
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.7.0
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.8.0
 - pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.9.1
+- pkg:swift/github.com/measure-sh/measure@measure_flutter-v0.9.2
 - pkg:swift/github.com/measure-sh/measure@rn-v0.1.0
 - pkg:swift/github.com/measure-sh/measure@rn-v0.1.1
 - pkg:swift/github.com/measure-sh/measure@rn-v0.2.0
