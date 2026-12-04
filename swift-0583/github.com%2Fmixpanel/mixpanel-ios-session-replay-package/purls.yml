@@ -41,6 +41,8 @@
 - pkg:swift/github.com/mixpanel/mixpanel-ios-session-replay-package@1.6.0%5E%7B%7D
 - pkg:swift/github.com/mixpanel/mixpanel-ios-session-replay-package@1.6.1
 - pkg:swift/github.com/mixpanel/mixpanel-ios-session-replay-package@1.6.1%5E%7B%7D
+- pkg:swift/github.com/mixpanel/mixpanel-ios-session-replay-package@1.6.2
+- pkg:swift/github.com/mixpanel/mixpanel-ios-session-replay-package@1.6.2%5E%7B%7D
 - pkg:swift/github.com/mixpanel/mixpanel-ios-session-replay-package@2.0.0
 - pkg:swift/github.com/mixpanel/mixpanel-ios-session-replay-package@2.0.0%5E%7B%7D
 - pkg:swift/github.com/mixpanel/mixpanel-ios-session-replay-package@2.1.0
