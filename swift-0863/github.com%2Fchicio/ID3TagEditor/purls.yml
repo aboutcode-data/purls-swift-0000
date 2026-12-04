@@ -33,3 +33,4 @@
 - pkg:swift/github.com/chicio/ID3TagEditor@5.4.0
 - pkg:swift/github.com/chicio/ID3TagEditor@5.5.0
 - pkg:swift/github.com/chicio/ID3TagEditor@5.6.0
+- pkg:swift/github.com/chicio/ID3TagEditor@6.0.0
