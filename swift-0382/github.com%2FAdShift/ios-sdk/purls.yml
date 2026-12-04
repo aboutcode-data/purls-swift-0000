@@ -14,3 +14,4 @@
 - pkg:swift/github.com/AdShift/ios-sdk@v2.4.0
 - pkg:swift/github.com/AdShift/ios-sdk@v3.0.0
 - pkg:swift/github.com/AdShift/ios-sdk@v3.1.0
+- pkg:swift/github.com/AdShift/ios-sdk@v3.1.1
