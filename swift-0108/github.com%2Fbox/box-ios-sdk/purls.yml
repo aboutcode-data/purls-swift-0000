@@ -31,6 +31,8 @@
 - pkg:swift/github.com/box/box-ios-sdk@10.2.0%5E%7B%7D
 - pkg:swift/github.com/box/box-ios-sdk@10.20.0
 - pkg:swift/github.com/box/box-ios-sdk@10.20.0%5E%7B%7D
+- pkg:swift/github.com/box/box-ios-sdk@10.21.0
+- pkg:swift/github.com/box/box-ios-sdk@10.21.0%5E%7B%7D
 - pkg:swift/github.com/box/box-ios-sdk@10.3.0
 - pkg:swift/github.com/box/box-ios-sdk@10.3.0%5E%7B%7D
 - pkg:swift/github.com/box/box-ios-sdk@10.4.0
