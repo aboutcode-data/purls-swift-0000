@@ -515,3 +515,8 @@
 - pkg:swift/github.com/rickclephas/KMP-NativeCoroutines@v1.0.7-spm-combine
 - pkg:swift/github.com/rickclephas/KMP-NativeCoroutines@v1.0.7-spm-no-deps
 - pkg:swift/github.com/rickclephas/KMP-NativeCoroutines@v1.0.7-spm-rxswift
+- pkg:swift/github.com/rickclephas/KMP-NativeCoroutines@v1.0.8
+- pkg:swift/github.com/rickclephas/KMP-NativeCoroutines@v1.0.8-spm-async
+- pkg:swift/github.com/rickclephas/KMP-NativeCoroutines@v1.0.8-spm-combine
+- pkg:swift/github.com/rickclephas/KMP-NativeCoroutines@v1.0.8-spm-no-deps
+- pkg:swift/github.com/rickclephas/KMP-NativeCoroutines@v1.0.8-spm-rxswift

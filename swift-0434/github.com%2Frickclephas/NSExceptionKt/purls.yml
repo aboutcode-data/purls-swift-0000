@@ -151,3 +151,6 @@
 - pkg:swift/github.com/rickclephas/NSExceptionKt@v1.1.1-kotlin-2.5.0-RC
 - pkg:swift/github.com/rickclephas/NSExceptionKt@v1.1.1-spm-bugsnag
 - pkg:swift/github.com/rickclephas/NSExceptionKt@v1.1.1-spm-crashlytics
+- pkg:swift/github.com/rickclephas/NSExceptionKt@v1.1.2
+- pkg:swift/github.com/rickclephas/NSExceptionKt@v1.1.2-spm-bugsnag
+- pkg:swift/github.com/rickclephas/NSExceptionKt@v1.1.2-spm-crashlytics
