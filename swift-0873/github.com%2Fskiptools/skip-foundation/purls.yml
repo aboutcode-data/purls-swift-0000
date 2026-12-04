@@ -365,3 +365,4 @@
 - pkg:swift/github.com/skiptools/skip-foundation@1.4.7
 - pkg:swift/github.com/skiptools/skip-foundation@1.4.8
 - pkg:swift/github.com/skiptools/skip-foundation@1.4.9
+- pkg:swift/github.com/skiptools/skip-foundation@1.5.0
