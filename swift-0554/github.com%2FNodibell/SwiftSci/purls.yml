@@ -80,6 +80,12 @@
 - pkg:swift/github.com/Nodibell/SwiftSci@v3.16.1%5E%7B%7D
 - pkg:swift/github.com/Nodibell/SwiftSci@v3.16.2
 - pkg:swift/github.com/Nodibell/SwiftSci@v3.16.2%5E%7B%7D
+- pkg:swift/github.com/Nodibell/SwiftSci@v3.16.3
+- pkg:swift/github.com/Nodibell/SwiftSci@v3.16.3%5E%7B%7D
+- pkg:swift/github.com/Nodibell/SwiftSci@v3.17.0
+- pkg:swift/github.com/Nodibell/SwiftSci@v3.17.0%5E%7B%7D
+- pkg:swift/github.com/Nodibell/SwiftSci@v3.17.1
+- pkg:swift/github.com/Nodibell/SwiftSci@v3.17.1%5E%7B%7D
 - pkg:swift/github.com/Nodibell/SwiftSci@v3.2.0
 - pkg:swift/github.com/Nodibell/SwiftSci@v3.2.0%5E%7B%7D
 - pkg:swift/github.com/Nodibell/SwiftSci@v3.3.0
