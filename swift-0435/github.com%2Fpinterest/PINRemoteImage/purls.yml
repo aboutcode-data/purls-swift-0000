@@ -218,3 +218,4 @@
 - pkg:swift/github.com/pinterest/PINRemoteImage@releases/p14.7
 - pkg:swift/github.com/pinterest/PINRemoteImage@releases/p14.8
 - pkg:swift/github.com/pinterest/PINRemoteImage@releases/p14.9
+- pkg:swift/github.com/pinterest/PINRemoteImage@releases/p15.1
