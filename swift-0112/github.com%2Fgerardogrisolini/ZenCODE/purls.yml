@@ -431,3 +431,5 @@
 - pkg:swift/github.com/gerardogrisolini/ZenCODE@v6.3.2%5E%7B%7D
 - pkg:swift/github.com/gerardogrisolini/ZenCODE@v6.3.3
 - pkg:swift/github.com/gerardogrisolini/ZenCODE@v6.3.3%5E%7B%7D
+- pkg:swift/github.com/gerardogrisolini/ZenCODE@v7.0.0
+- pkg:swift/github.com/gerardogrisolini/ZenCODE@v7.0.0%5E%7B%7D
