@@ -20,3 +20,5 @@
 - pkg:swift/github.com/MTSWebServices/mts-analytics-ios-sdk@6.5.1%5E%7B%7D
 - pkg:swift/github.com/MTSWebServices/mts-analytics-ios-sdk@6.6.0
 - pkg:swift/github.com/MTSWebServices/mts-analytics-ios-sdk@6.6.0%5E%7B%7D
+- pkg:swift/github.com/MTSWebServices/mts-analytics-ios-sdk@6.7.0
+- pkg:swift/github.com/MTSWebServices/mts-analytics-ios-sdk@6.7.0%5E%7B%7D
