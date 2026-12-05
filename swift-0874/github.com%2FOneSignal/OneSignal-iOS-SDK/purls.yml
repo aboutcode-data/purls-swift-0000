@@ -245,3 +245,4 @@
 - pkg:swift/github.com/OneSignal/OneSignal-iOS-SDK@5.7.0
 - pkg:swift/github.com/OneSignal/OneSignal-iOS-SDK@5.8.0
 - pkg:swift/github.com/OneSignal/OneSignal-iOS-SDK@5.8.1
+- pkg:swift/github.com/OneSignal/OneSignal-iOS-SDK@5.9.0
