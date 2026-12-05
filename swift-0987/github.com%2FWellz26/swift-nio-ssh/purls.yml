@@ -12,4 +12,6 @@
 - pkg:swift/github.com/Wellz26/swift-nio-ssh@0.3.6
 - pkg:swift/github.com/Wellz26/swift-nio-ssh@0.3.7
 - pkg:swift/github.com/Wellz26/swift-nio-ssh@0.3.7%5E%7B%7D
+- pkg:swift/github.com/Wellz26/swift-nio-ssh@0.3.8
+- pkg:swift/github.com/Wellz26/swift-nio-ssh@0.3.8%5E%7B%7D
 - pkg:swift/github.com/Wellz26/swift-nio-ssh@0.4.0
