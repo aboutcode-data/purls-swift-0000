@@ -9,6 +9,8 @@
 - pkg:swift/github.com/MappedIn/ios@6.10.0%5E%7B%7D
 - pkg:swift/github.com/MappedIn/ios@6.11.0
 - pkg:swift/github.com/MappedIn/ios@6.11.0%5E%7B%7D
+- pkg:swift/github.com/MappedIn/ios@6.12.0
+- pkg:swift/github.com/MappedIn/ios@6.12.0%5E%7B%7D
 - pkg:swift/github.com/MappedIn/ios@6.2.0
 - pkg:swift/github.com/MappedIn/ios@6.2.0%5E%7B%7D
 - pkg:swift/github.com/MappedIn/ios@6.2.0-alpha.1
