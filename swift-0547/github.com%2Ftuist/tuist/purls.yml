@@ -2731,6 +2731,7 @@
 - pkg:swift/github.com/tuist/tuist@gradle%400.25.2
 - pkg:swift/github.com/tuist/tuist@gradle%400.25.3
 - pkg:swift/github.com/tuist/tuist@gradle%400.25.4
+- pkg:swift/github.com/tuist/tuist@gradle%400.26.0
 - pkg:swift/github.com/tuist/tuist@gradle%400.3.0
 - pkg:swift/github.com/tuist/tuist@gradle%400.4.0
 - pkg:swift/github.com/tuist/tuist@gradle%400.5.0
@@ -6577,6 +6578,9 @@
 - pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.171
 - pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.172
 - pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.173
+- pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.174
+- pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.175
+- pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.176
 - pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.18
 - pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.19
 - pkg:swift/github.com/tuist/tuist@server%401.361.0-canary.2
@@ -6892,6 +6896,7 @@
 - pkg:swift/github.com/tuist/tuist@tuist-ex%401.2.0
 - pkg:swift/github.com/tuist/tuist@tuist-ex%401.3.0
 - pkg:swift/github.com/tuist/tuist@tuist-ex%401.4.0
+- pkg:swift/github.com/tuist/tuist@tuist-ex%401.5.0
 - pkg:swift/github.com/tuist/tuist@verification/dashboard-loading-a98c6b00c3
 - pkg:swift/github.com/tuist/tuist@xcresult-processor-image%400.1.0
 - pkg:swift/github.com/tuist/tuist@xcresult-processor-image%400.10.0
