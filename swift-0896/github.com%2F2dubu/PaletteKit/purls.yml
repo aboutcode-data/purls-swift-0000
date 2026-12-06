@@ -20,3 +20,6 @@
 - pkg:swift/github.com/2dubu/PaletteKit@v2.1.1
 - pkg:swift/github.com/2dubu/PaletteKit@v2.2.0
 - pkg:swift/github.com/2dubu/PaletteKit@v2.3.0
+- pkg:swift/github.com/2dubu/PaletteKit@v2.3.1
+- pkg:swift/github.com/2dubu/PaletteKit@v3.0.0
+- pkg:swift/github.com/2dubu/PaletteKit@v3.1.0
