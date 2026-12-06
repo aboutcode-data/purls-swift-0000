@@ -101,6 +101,9 @@
 - pkg:swift/github.com/fdenis75/MosaicKit@2.0.0
 - pkg:swift/github.com/fdenis75/MosaicKit@2.0.1
 - pkg:swift/github.com/fdenis75/MosaicKit@2.0.1.1
+- pkg:swift/github.com/fdenis75/MosaicKit@2.0.10
+- pkg:swift/github.com/fdenis75/MosaicKit@2.0.10%5E%7B%7D
+- pkg:swift/github.com/fdenis75/MosaicKit@2.0.11
 - pkg:swift/github.com/fdenis75/MosaicKit@2.0.2
 - pkg:swift/github.com/fdenis75/MosaicKit@2.0.2%5E%7B%7D
 - pkg:swift/github.com/fdenis75/MosaicKit@2.0.3
