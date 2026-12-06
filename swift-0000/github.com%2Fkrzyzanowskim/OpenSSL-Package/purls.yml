@@ -32,3 +32,5 @@
 - pkg:swift/github.com/krzyzanowskim/OpenSSL-Package@3.6.3000%5E%7B%7D
 - pkg:swift/github.com/krzyzanowskim/OpenSSL-Package@3.6.5000
 - pkg:swift/github.com/krzyzanowskim/OpenSSL-Package@3.6.5000%5E%7B%7D
+- pkg:swift/github.com/krzyzanowskim/OpenSSL-Package@4.1.1000
+- pkg:swift/github.com/krzyzanowskim/OpenSSL-Package@4.1.1000%5E%7B%7D
