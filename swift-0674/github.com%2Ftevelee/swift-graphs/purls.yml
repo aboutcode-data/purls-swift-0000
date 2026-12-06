@@ -30,3 +30,7 @@
 - pkg:swift/github.com/tevelee/swift-graphs@0.6.1%5E%7B%7D
 - pkg:swift/github.com/tevelee/swift-graphs@0.6.2
 - pkg:swift/github.com/tevelee/swift-graphs@0.6.2%5E%7B%7D
+- pkg:swift/github.com/tevelee/swift-graphs@0.7.0
+- pkg:swift/github.com/tevelee/swift-graphs@0.7.0%5E%7B%7D
+- pkg:swift/github.com/tevelee/swift-graphs@0.8.0
+- pkg:swift/github.com/tevelee/swift-graphs@0.8.0%5E%7B%7D
