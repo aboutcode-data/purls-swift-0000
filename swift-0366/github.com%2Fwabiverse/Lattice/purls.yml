@@ -1,3 +1,5 @@
 - pkg:swift/github.com/wabiverse/Lattice@v1.0.0
 - pkg:swift/github.com/wabiverse/Lattice@v1.0.1
 - pkg:swift/github.com/wabiverse/Lattice@v1.0.2
+- pkg:swift/github.com/wabiverse/Lattice@v1.0.3
+- pkg:swift/github.com/wabiverse/Lattice@v1.0.3%5E%7B%7D
