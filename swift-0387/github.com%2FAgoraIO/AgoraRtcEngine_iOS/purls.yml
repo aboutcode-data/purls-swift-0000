@@ -138,6 +138,8 @@
 - pkg:swift/github.com/AgoraIO/AgoraRtcEngine_iOS@4.2.3-vision.1
 - pkg:swift/github.com/AgoraIO/AgoraRtcEngine_iOS@4.2.6
 - pkg:swift/github.com/AgoraIO/AgoraRtcEngine_iOS@4.2.6%5E%7B%7D
+- pkg:swift/github.com/AgoraIO/AgoraRtcEngine_iOS@4.2.6.171
+- pkg:swift/github.com/AgoraIO/AgoraRtcEngine_iOS@4.2.6.171%5E%7B%7D
 - pkg:swift/github.com/AgoraIO/AgoraRtcEngine_iOS@4.2.6.vision.1
 - pkg:swift/github.com/AgoraIO/AgoraRtcEngine_iOS@4.2.6.vision.1%5E%7B%7D
 - pkg:swift/github.com/AgoraIO/AgoraRtcEngine_iOS@4.2.6.vision.2
