@@ -28,6 +28,8 @@
 - pkg:swift/github.com/nicklockwood/ShapeScript@1.12.4
 - pkg:swift/github.com/nicklockwood/ShapeScript@1.12.5
 - pkg:swift/github.com/nicklockwood/ShapeScript@1.12.6
+- pkg:swift/github.com/nicklockwood/ShapeScript@1.12.7
+- pkg:swift/github.com/nicklockwood/ShapeScript@1.12.8
 - pkg:swift/github.com/nicklockwood/ShapeScript@1.2.0
 - pkg:swift/github.com/nicklockwood/ShapeScript@1.2.1
 - pkg:swift/github.com/nicklockwood/ShapeScript@1.2.2
