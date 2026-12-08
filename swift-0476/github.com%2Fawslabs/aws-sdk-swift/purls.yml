@@ -1085,6 +1085,8 @@
 - pkg:swift/github.com/awslabs/aws-sdk-swift@1.8.42%5E%7B%7D
 - pkg:swift/github.com/awslabs/aws-sdk-swift@1.8.43
 - pkg:swift/github.com/awslabs/aws-sdk-swift@1.8.43%5E%7B%7D
+- pkg:swift/github.com/awslabs/aws-sdk-swift@1.8.44
+- pkg:swift/github.com/awslabs/aws-sdk-swift@1.8.44%5E%7B%7D
 - pkg:swift/github.com/awslabs/aws-sdk-swift@1.8.5
 - pkg:swift/github.com/awslabs/aws-sdk-swift@1.8.5%5E%7B%7D
 - pkg:swift/github.com/awslabs/aws-sdk-swift@1.8.6
