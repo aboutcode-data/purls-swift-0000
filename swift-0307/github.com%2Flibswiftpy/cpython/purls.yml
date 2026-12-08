@@ -26,6 +26,10 @@
 - pkg:swift/github.com/libswiftpy/cpython@3.15.2-swiftpy.2%5E%7B%7D
 - pkg:swift/github.com/libswiftpy/cpython@3.15.2-swiftpy.3
 - pkg:swift/github.com/libswiftpy/cpython@3.15.2-swiftpy.3%5E%7B%7D
+- pkg:swift/github.com/libswiftpy/cpython@3.15.2-swiftpy.4
+- pkg:swift/github.com/libswiftpy/cpython@3.15.2-swiftpy.4%5E%7B%7D
+- pkg:swift/github.com/libswiftpy/cpython@3.15.2-swiftpy.5
+- pkg:swift/github.com/libswiftpy/cpython@3.15.2-swiftpy.5%5E%7B%7D
 - pkg:swift/github.com/libswiftpy/cpython@3.2
 - pkg:swift/github.com/libswiftpy/cpython@3.2%5E%7B%7D
 - pkg:swift/github.com/libswiftpy/cpython@3.3
