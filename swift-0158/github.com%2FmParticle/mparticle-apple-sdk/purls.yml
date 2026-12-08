@@ -313,3 +313,4 @@
 - pkg:swift/github.com/mParticle/mparticle-apple-sdk@v9.7.5
 - pkg:swift/github.com/mParticle/mparticle-apple-sdk@v9.7.6
 - pkg:swift/github.com/mParticle/mparticle-apple-sdk@v9.8.0
+- pkg:swift/github.com/mParticle/mparticle-apple-sdk@v9.8.1
