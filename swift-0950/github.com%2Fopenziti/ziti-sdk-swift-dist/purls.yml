@@ -191,6 +191,8 @@
 - pkg:swift/github.com/openziti/ziti-sdk-swift-dist@0.42.1%5E%7B%7D
 - pkg:swift/github.com/openziti/ziti-sdk-swift-dist@0.42.2
 - pkg:swift/github.com/openziti/ziti-sdk-swift-dist@0.42.2%5E%7B%7D
+- pkg:swift/github.com/openziti/ziti-sdk-swift-dist@0.42.4
+- pkg:swift/github.com/openziti/ziti-sdk-swift-dist@0.42.4%5E%7B%7D
 - pkg:swift/github.com/openziti/ziti-sdk-swift-dist@2.0.0-alpha1
 - pkg:swift/github.com/openziti/ziti-sdk-swift-dist@2.0.0-alpha1%5E%7B%7D
 - pkg:swift/github.com/openziti/ziti-sdk-swift-dist@2.0.0-alpha2
