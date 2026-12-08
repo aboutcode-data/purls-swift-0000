@@ -1,3 +1,4 @@
+- pkg:swift/github.com/customerio/cdp-analytics-swift@1.10.4%2Bcio.1
 - pkg:swift/github.com/customerio/cdp-analytics-swift@1.5.11%2Bcio.1
 - pkg:swift/github.com/customerio/cdp-analytics-swift@1.5.11%2Bcio.1%5E%7B%7D
 - pkg:swift/github.com/customerio/cdp-analytics-swift@1.5.12%2Bcio.1
