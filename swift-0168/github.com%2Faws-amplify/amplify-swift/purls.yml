@@ -1176,6 +1176,8 @@
 - pkg:swift/github.com/aws-amplify/amplify-swift@2.64.1-unstable.6%5E%7B%7D
 - pkg:swift/github.com/aws-amplify/amplify-swift@2.64.1-unstable.7
 - pkg:swift/github.com/aws-amplify/amplify-swift@2.64.1-unstable.7%5E%7B%7D
+- pkg:swift/github.com/aws-amplify/amplify-swift@2.64.1-unstable.8
+- pkg:swift/github.com/aws-amplify/amplify-swift@2.64.1-unstable.8%5E%7B%7D
 - pkg:swift/github.com/aws-amplify/amplify-swift@2.7.0
 - pkg:swift/github.com/aws-amplify/amplify-swift@2.7.0%5E%7B%7D
 - pkg:swift/github.com/aws-amplify/amplify-swift@2.7.1
