@@ -101,6 +101,7 @@
 - pkg:swift/github.com/twilio/twilio-video-ios@5.8.3
 - pkg:swift/github.com/twilio/twilio-video-ios@5.8.4
 - pkg:swift/github.com/twilio/twilio-video-ios@5.9.0
+- pkg:swift/github.com/twilio/twilio-video-ios@6.0.0
 - pkg:swift/github.com/twilio/twilio-video-ios@v1.3.10
 - pkg:swift/github.com/twilio/twilio-video-ios@v1.3.8
 - pkg:swift/github.com/twilio/twilio-video-ios@v1.3.9
