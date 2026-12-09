@@ -112,3 +112,4 @@
 - pkg:swift/github.com/nextcloud/NextcloudKit@7.7.0%5E%7B%7D
 - pkg:swift/github.com/nextcloud/NextcloudKit@7.7.1
 - pkg:swift/github.com/nextcloud/NextcloudKit@7.8.0
+- pkg:swift/github.com/nextcloud/NextcloudKit@7.8.1
