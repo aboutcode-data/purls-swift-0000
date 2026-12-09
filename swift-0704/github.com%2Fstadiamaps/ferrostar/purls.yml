@@ -183,6 +183,8 @@
 - pkg:swift/github.com/stadiamaps/ferrostar@0.6.1%5E%7B%7D
 - pkg:swift/github.com/stadiamaps/ferrostar@0.60.0
 - pkg:swift/github.com/stadiamaps/ferrostar@0.60.0%5E%7B%7D
+- pkg:swift/github.com/stadiamaps/ferrostar@0.61.0
+- pkg:swift/github.com/stadiamaps/ferrostar@0.61.0%5E%7B%7D
 - pkg:swift/github.com/stadiamaps/ferrostar@0.7.0
 - pkg:swift/github.com/stadiamaps/ferrostar@0.7.0%5E%7B%7D
 - pkg:swift/github.com/stadiamaps/ferrostar@0.7.1
