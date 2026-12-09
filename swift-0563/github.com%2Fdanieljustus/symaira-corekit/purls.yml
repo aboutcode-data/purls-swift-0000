@@ -84,6 +84,8 @@
 - pkg:swift/github.com/danieljustus/symaira-corekit@v0.31.0%5E%7B%7D
 - pkg:swift/github.com/danieljustus/symaira-corekit@v0.31.1
 - pkg:swift/github.com/danieljustus/symaira-corekit@v0.31.1%5E%7B%7D
+- pkg:swift/github.com/danieljustus/symaira-corekit@v0.31.2
+- pkg:swift/github.com/danieljustus/symaira-corekit@v0.31.2%5E%7B%7D
 - pkg:swift/github.com/danieljustus/symaira-corekit@v0.4.0
 - pkg:swift/github.com/danieljustus/symaira-corekit@v0.4.1
 - pkg:swift/github.com/danieljustus/symaira-corekit@v0.4.2
