@@ -1082,6 +1082,8 @@
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-03-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a
+- pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-DEVELOPMENT-SNAPSHOT-2021-11-02-a
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-DEVELOPMENT-SNAPSHOT-2021-11-02-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-DEVELOPMENT-SNAPSHOT-2021-11-10-a
@@ -2234,3 +2236,5 @@
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-DEVELOPMENT-SNAPSHOT-2026-11-30-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a
 - pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-DEVELOPMENT-SNAPSHOT-2026-12-07-a
+- pkg:swift/github.com/swiftlang/swift-docc-symbolkit@swift-DEVELOPMENT-SNAPSHOT-2026-12-07-a%5E%7B%7D
