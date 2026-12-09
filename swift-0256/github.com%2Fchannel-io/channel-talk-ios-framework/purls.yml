@@ -81,6 +81,7 @@
 - pkg:swift/github.com/channel-io/channel-talk-ios-framework@13.3.6
 - pkg:swift/github.com/channel-io/channel-talk-ios-framework@13.4.0
 - pkg:swift/github.com/channel-io/channel-talk-ios-framework@13.4.1
+- pkg:swift/github.com/channel-io/channel-talk-ios-framework@13.4.2
 - pkg:swift/github.com/channel-io/channel-talk-ios-framework@8.0.0
 - pkg:swift/github.com/channel-io/channel-talk-ios-framework@8.0.1
 - pkg:swift/github.com/channel-io/channel-talk-ios-framework@8.0.2
