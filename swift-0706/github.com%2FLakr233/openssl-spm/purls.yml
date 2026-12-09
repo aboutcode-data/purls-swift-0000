@@ -10,6 +10,7 @@
 - pkg:swift/github.com/Lakr233/openssl-spm@3.6.2
 - pkg:swift/github.com/Lakr233/openssl-spm@4.0.0
 - pkg:swift/github.com/Lakr233/openssl-spm@4.0.1
+- pkg:swift/github.com/Lakr233/openssl-spm@4.1.1
 - pkg:swift/github.com/Lakr233/openssl-spm@openssl-3.2.0
 - pkg:swift/github.com/Lakr233/openssl-spm@storage.3.2.1
 - pkg:swift/github.com/Lakr233/openssl-spm@storage.3.3.0
@@ -23,4 +24,5 @@
 - pkg:swift/github.com/Lakr233/openssl-spm@storage.3.6.2
 - pkg:swift/github.com/Lakr233/openssl-spm@storage.4.0.0
 - pkg:swift/github.com/Lakr233/openssl-spm@storage.4.0.1
+- pkg:swift/github.com/Lakr233/openssl-spm@storage.4.1.1
 - pkg:swift/github.com/Lakr233/openssl-spm@storage.openssl-3.2.0
