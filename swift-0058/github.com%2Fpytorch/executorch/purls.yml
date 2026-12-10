@@ -125,6 +125,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/binaries/3049
 - pkg:swift/github.com/pytorch/executorch@ciflow/binaries/all/2053
 - pkg:swift/github.com/pytorch/executorch@ciflow/binaries/all/2363
+- pkg:swift/github.com/pytorch/executorch@ciflow/binaries/all/26348
 - pkg:swift/github.com/pytorch/executorch@ciflow/binaries/all/2969
 - pkg:swift/github.com/pytorch/executorch@ciflow/binaries/all/3049
 - pkg:swift/github.com/pytorch/executorch@ciflow/binaries/all/3789
@@ -142,11 +143,12 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/24771
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/25425
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26172
+- pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26327
+- pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26348
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/10955
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/23359
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/23504
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/25757
-- pkg:swift/github.com/pytorch/executorch@ciflow/docker/25825
 - pkg:swift/github.com/pytorch/executorch@ciflow/metal/24105
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/23359
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/24105
@@ -161,11 +163,12 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/periodic/release-1.6-80264e11d23a-20261102-184116
 - pkg:swift/github.com/pytorch/executorch@ciflow/rocm/22847
 - pkg:swift/github.com/pytorch/executorch@ciflow/rocm/23712
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/25300
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/25308
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/25722
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/26038
-- pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/26311
-- pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/26312
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/26325
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/26328
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/0015c766b033b2f6cdaa314dd0f51c817eeb3e76
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/0061fd29914b9fdbc5b275b165f15db8e82bd844
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/00f06544be6b674f2ce8c1a746b76f23cf585d21
@@ -174,6 +177,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/0295293e4aceb0a4a9d51bed47c97fe55811a59f
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/02b9df3da534fd7e1fb7a9068ae4603a5c5331ed
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/02ee1cadd3017f56622daf91914d4de5f26bb25b
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/037a941348b21e037486c846cecd6363941a11a5
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/048666730b18387e3e460cc9f7bdbd7af0e33773
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/04f900291eabf68a3eb501328a3a31c5c2285c39
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/05092c126d4ed5563527f0dab57f3c5da1a7f2a7
@@ -279,7 +283,6 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25168
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25219
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25412
-- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25413
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25414
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25415
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25416
@@ -386,6 +389,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/48afcd7b824eb6e1a8e82c5916699c9a0812fa28
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/49fd4ddf9f4c6aef6695a31f5006bda65b929b70
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/4a7f2903e004b994f147dd6bfc662708393fccec
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/4b6eca4097387d92fb0db71f9a4db0be7b8a6dff
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/4c31acaf173f5cb218f74687e2e35370321f189f
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/4ce2ec2ee639d3a3aa8b2503f757319dcbb0f733
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/4cfab496ef4726a94df466a950c97863a2bacb0a
@@ -486,6 +490,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/852b1fff2c055b84c44cd1d5892f04cee521f872
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/85f503a130d1a4ca50c2e16ec4519717a04c151e
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/8734b061f1171e9376c8e8f36208532d30dea411
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/87490512dd3a8928ff8f0879f4449634f4ec2d0c
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/87d6190b20fc5c450e0e08fea936068cf8d2cbf9
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/88a5f60543adb2e0baebf451a8d066c6649fd4b7
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/88ff5d91385b790a1d98e7052f9d8046e3a94315
@@ -523,6 +528,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/96b2b405202ec328c55511c9a4f566d9b51f2083
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/96c621dc242590e286080f9b84e20b2bf4895aad
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/98755608277ffd0ce88f24e3f7dd3de6983ce18a
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/98ec52d06dec2b7f21529cb9b15fec7a80aaa914
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/9918b00bd065afbc92d8eb59c3b86b2639c416a7
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/9a61a2b80e5acd66cc80dd488b396e32be62580b
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/9a81281f82dc712be3d94498fc6b4600977d60b3
@@ -608,6 +614,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/c1ab845be19a341330ad3f0ae2883ba6655db168
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/c27baa8031862fb7528bb87616d6793a032a1257
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/c29858dc531aa8f45831c7d3e866ee92e0334084
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/c43f71a066ed04a3b234c3724d557a6a5135727c
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/c491d01aec5d8b4a3ff8a77e31eadac92271d4a7
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/c54b0ede81eaeec26dd2d0c8c2d9ee5293eb9116
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/c570b6c146beed40b4f68f136c38787cb5af0861
