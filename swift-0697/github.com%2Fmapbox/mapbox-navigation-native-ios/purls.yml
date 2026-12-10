@@ -2351,6 +2351,7 @@
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.35.2
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.35.3
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.35.4
+- pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.35.5
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.36.0
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.36.0-SNAPSHOT-11-02--10-10.git-fabda83
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.36.0-SNAPSHOT-11-02--14-48.git-3121bd9
@@ -2439,6 +2440,7 @@
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.38.0-SNAPSHOT-12-08--12-19.git-0f4a086
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.38.0-SNAPSHOT-12-09--01-23.git-1f5c61f
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.38.0-SNAPSHOT-12-09--09-43.git-97babe7
+- pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v324.38.0-SNAPSHOT-12-10--01-31.git-2b5ca69
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v325.0.0-SNAPSHOT-04-07--17-58.git-60672e8
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v325.0.0-SNAPSHOT-04-08--04-29.git-7521820
 - pkg:swift/github.com/mapbox/mapbox-navigation-native-ios@v325.0.0-alpha.2
