@@ -8,6 +8,9 @@
 - pkg:swift/github.com/searlsco/splint@0.12.4
 - pkg:swift/github.com/searlsco/splint@0.13.0
 - pkg:swift/github.com/searlsco/splint@0.14.0
+- pkg:swift/github.com/searlsco/splint@0.15.0
+- pkg:swift/github.com/searlsco/splint@0.16.0
+- pkg:swift/github.com/searlsco/splint@0.17.0
 - pkg:swift/github.com/searlsco/splint@0.2.0
 - pkg:swift/github.com/searlsco/splint@0.3.0
 - pkg:swift/github.com/searlsco/splint@0.4.0
