@@ -24,3 +24,4 @@
 - pkg:swift/github.com/Kingpin-Apps/swift-cardano-wallet@2.0.7
 - pkg:swift/github.com/Kingpin-Apps/swift-cardano-wallet@2.0.8
 - pkg:swift/github.com/Kingpin-Apps/swift-cardano-wallet@2.0.9
+- pkg:swift/github.com/Kingpin-Apps/swift-cardano-wallet@2.1.0
