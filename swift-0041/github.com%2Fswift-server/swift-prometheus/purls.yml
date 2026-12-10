@@ -38,3 +38,4 @@
 - pkg:swift/github.com/swift-server/swift-prometheus@2.3.0
 - pkg:swift/github.com/swift-server/swift-prometheus@2.4.0
 - pkg:swift/github.com/swift-server/swift-prometheus@2.4.1
+- pkg:swift/github.com/swift-server/swift-prometheus@2.5.0
