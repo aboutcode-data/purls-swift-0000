@@ -402,6 +402,8 @@
 - pkg:swift/github.com/tuist/noora@0.57.7%5E%7B%7D
 - pkg:swift/github.com/tuist/noora@0.57.8
 - pkg:swift/github.com/tuist/noora@0.57.8%5E%7B%7D
+- pkg:swift/github.com/tuist/noora@0.57.9
+- pkg:swift/github.com/tuist/noora@0.57.9%5E%7B%7D
 - pkg:swift/github.com/tuist/noora@0.6.0
 - pkg:swift/github.com/tuist/noora@0.7.0
 - pkg:swift/github.com/tuist/noora@0.8.0
