@@ -400,3 +400,5 @@
 - pkg:swift/github.com/SecondMouseAU/OCCTSwift@v4.0.0-lts.1
 - pkg:swift/github.com/SecondMouseAU/OCCTSwift@v4.0.0-rc.1
 - pkg:swift/github.com/SecondMouseAU/OCCTSwift@v4.0.1
+- pkg:swift/github.com/SecondMouseAU/OCCTSwift@v4.0.1-lts.1
+- pkg:swift/github.com/SecondMouseAU/OCCTSwift@v4.0.1-lts.1%5E%7B%7D
