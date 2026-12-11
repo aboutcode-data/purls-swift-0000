@@ -96,3 +96,4 @@
 - pkg:swift/github.com/yandex/vgsl@8.3.2
 - pkg:swift/github.com/yandex/vgsl@8.4.0
 - pkg:swift/github.com/yandex/vgsl@8.4.1
+- pkg:swift/github.com/yandex/vgsl@8.4.2
