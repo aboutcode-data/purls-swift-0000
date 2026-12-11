@@ -176,3 +176,4 @@
 - pkg:swift/github.com/clerk/clerk-ios@1.7.4
 - pkg:swift/github.com/clerk/clerk-ios@1.7.5
 - pkg:swift/github.com/clerk/clerk-ios@1.8.0
+- pkg:swift/github.com/clerk/clerk-ios@1.8.1
