@@ -165,6 +165,7 @@
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@26.11.0-ms-202611121458
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@26.11.0-ms-202611130135
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@26.11.0-ms-202611130704
+- pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@26.11.1-ms-202612110437
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@26.4.0
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@26.4.0-ms-202504041530
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@26.4.0-ms-202604011630
@@ -281,6 +282,7 @@
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@27.3.0-ms-202611140736
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@27.3.0-ms-202611170624
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@27.3.0-ms-202612091047
+- pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@27.3.0-ms-202612101617
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@3.0.0
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@3.0.1
 - pkg:swift/github.com/SAP/cloud-sdk-ios-fiori@3.0.2
