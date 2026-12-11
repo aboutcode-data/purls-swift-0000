@@ -231,6 +231,7 @@
 - pkg:swift/github.com/LogRocket/logrocket-ios-swift-package@3.19.0
 - pkg:swift/github.com/LogRocket/logrocket-ios-swift-package@3.19.1
 - pkg:swift/github.com/LogRocket/logrocket-ios-swift-package@3.19.2
+- pkg:swift/github.com/LogRocket/logrocket-ios-swift-package@3.19.3
 - pkg:swift/github.com/LogRocket/logrocket-ios-swift-package@3.2.0
 - pkg:swift/github.com/LogRocket/logrocket-ios-swift-package@3.2.1
 - pkg:swift/github.com/LogRocket/logrocket-ios-swift-package@3.2.2
