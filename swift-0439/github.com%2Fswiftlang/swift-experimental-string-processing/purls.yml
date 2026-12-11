@@ -1013,6 +1013,8 @@
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a
+- pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-DEVELOPMENT-SNAPSHOT-2023-01-14-a
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-DEVELOPMENT-SNAPSHOT-2023-01-14-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-DEVELOPMENT-SNAPSHOT-2023-01-16-a
@@ -1947,3 +1949,5 @@
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-DEVELOPMENT-SNAPSHOT-2026-12-07-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a
 - pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a
+- pkg:swift/github.com/swiftlang/swift-experimental-string-processing@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a%5E%7B%7D

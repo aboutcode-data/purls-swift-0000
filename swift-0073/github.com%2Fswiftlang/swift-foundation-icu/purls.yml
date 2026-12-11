@@ -499,6 +499,8 @@
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-04-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a
+- pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-DEVELOPMENT-SNAPSHOT-2024-08-16-a
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-DEVELOPMENT-SNAPSHOT-2024-08-16-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-DEVELOPMENT-SNAPSHOT-2024-08-18-a
@@ -893,3 +895,5 @@
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-DEVELOPMENT-SNAPSHOT-2026-12-07-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a
 - pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a
+- pkg:swift/github.com/swiftlang/swift-foundation-icu@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a%5E%7B%7D
