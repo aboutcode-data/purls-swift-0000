@@ -29,6 +29,7 @@
 - pkg:swift/github.com/MFB-Technologies-Inc/PSPDFKit-SP-Mirror@27.0.1
 - pkg:swift/github.com/MFB-Technologies-Inc/PSPDFKit-SP-Mirror@27.1.0
 - pkg:swift/github.com/MFB-Technologies-Inc/PSPDFKit-SP-Mirror@27.2.0
+- pkg:swift/github.com/MFB-Technologies-Inc/PSPDFKit-SP-Mirror@27.3.0
 - pkg:swift/github.com/MFB-Technologies-Inc/PSPDFKit-SP-Mirror@pre-14.10.0
 - pkg:swift/github.com/MFB-Technologies-Inc/PSPDFKit-SP-Mirror@pre-14.11.0
 - pkg:swift/github.com/MFB-Technologies-Inc/PSPDFKit-SP-Mirror@pre-14.12.0
