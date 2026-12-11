@@ -48,6 +48,7 @@
 - pkg:swift/github.com/devrev/devrev-sdk-ios@v3.0.0
 - pkg:swift/github.com/devrev/devrev-sdk-ios@v3.0.1
 - pkg:swift/github.com/devrev/devrev-sdk-ios@v3.0.10
+- pkg:swift/github.com/devrev/devrev-sdk-ios@v3.0.11
 - pkg:swift/github.com/devrev/devrev-sdk-ios@v3.0.2
 - pkg:swift/github.com/devrev/devrev-sdk-ios@v3.0.3
 - pkg:swift/github.com/devrev/devrev-sdk-ios@v3.0.4
