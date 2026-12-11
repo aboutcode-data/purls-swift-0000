@@ -68,6 +68,8 @@
 - pkg:swift/github.com/privy-io/privy-ios@2.19.0
 - pkg:swift/github.com/privy-io/privy-ios@2.19.1
 - pkg:swift/github.com/privy-io/privy-ios@2.2.0
+- pkg:swift/github.com/privy-io/privy-ios@2.20.0
+- pkg:swift/github.com/privy-io/privy-ios@2.20.0-rc.1
 - pkg:swift/github.com/privy-io/privy-ios@2.3.0
 - pkg:swift/github.com/privy-io/privy-ios@2.4.0
 - pkg:swift/github.com/privy-io/privy-ios@2.4.1
