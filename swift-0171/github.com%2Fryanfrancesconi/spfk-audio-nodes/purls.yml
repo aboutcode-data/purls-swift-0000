@@ -41,3 +41,5 @@
 - pkg:swift/github.com/ryanfrancesconi/spfk-audio-nodes@1.7.4%5E%7B%7D
 - pkg:swift/github.com/ryanfrancesconi/spfk-audio-nodes@2.0.0
 - pkg:swift/github.com/ryanfrancesconi/spfk-audio-nodes@2.0.0%5E%7B%7D
+- pkg:swift/github.com/ryanfrancesconi/spfk-audio-nodes@2.1.0
+- pkg:swift/github.com/ryanfrancesconi/spfk-audio-nodes@2.1.0%5E%7B%7D
