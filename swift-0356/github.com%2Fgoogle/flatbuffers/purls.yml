@@ -94,3 +94,5 @@
 - pkg:swift/github.com/google/flatbuffers@v25.2.10%5E%7B%7D
 - pkg:swift/github.com/google/flatbuffers@v25.9.23
 - pkg:swift/github.com/google/flatbuffers@v25.9.23%5E%7B%7D
+- pkg:swift/github.com/google/flatbuffers@v26.12.11
+- pkg:swift/github.com/google/flatbuffers@v26.12.11%5E%7B%7D
