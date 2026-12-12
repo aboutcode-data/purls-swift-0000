@@ -295,6 +295,7 @@
 - pkg:swift/github.com/algolia/algoliasearch-client-swift@9.55.0
 - pkg:swift/github.com/algolia/algoliasearch-client-swift@9.55.1
 - pkg:swift/github.com/algolia/algoliasearch-client-swift@9.56.0
+- pkg:swift/github.com/algolia/algoliasearch-client-swift@9.57.0
 - pkg:swift/github.com/algolia/algoliasearch-client-swift@9.6.0
 - pkg:swift/github.com/algolia/algoliasearch-client-swift@9.7.0
 - pkg:swift/github.com/algolia/algoliasearch-client-swift@9.7.1
