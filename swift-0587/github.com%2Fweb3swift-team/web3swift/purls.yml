@@ -132,3 +132,4 @@
 - pkg:swift/github.com/web3swift-team/web3swift@3.3.4
 - pkg:swift/github.com/web3swift-team/web3swift@3.3.4%5E%7B%7D
 - pkg:swift/github.com/web3swift-team/web3swift@3.4.0
+- pkg:swift/github.com/web3swift-team/web3swift@3.4.1
