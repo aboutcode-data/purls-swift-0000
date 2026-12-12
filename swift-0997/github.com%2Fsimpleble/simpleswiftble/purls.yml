@@ -27,5 +27,7 @@
 - pkg:swift/github.com/simpleble/simpleswiftble@v1.5.0-dev.20
 - pkg:swift/github.com/simpleble/simpleswiftble@v1.5.0-dev.21
 - pkg:swift/github.com/simpleble/simpleswiftble@v1.5.0-dev.22
+- pkg:swift/github.com/simpleble/simpleswiftble@v1.5.1
 - pkg:swift/github.com/simpleble/simpleswiftble@v1.5.1-dev.2
 - pkg:swift/github.com/simpleble/simpleswiftble@v1.5.1-dev.3
+- pkg:swift/github.com/simpleble/simpleswiftble@v1.5.2-dev.1
