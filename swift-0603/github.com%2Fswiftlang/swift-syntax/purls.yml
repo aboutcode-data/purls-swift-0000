@@ -1726,6 +1726,8 @@
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-syntax@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a
+- pkg:swift/github.com/swiftlang/swift-syntax@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-DEVELOPMENT-SNAPSHOT-2018-08-25-a
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-DEVELOPMENT-SNAPSHOT-2018-08-25-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-DEVELOPMENT-SNAPSHOT-2019-01-12-a
@@ -3393,4 +3395,6 @@
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a
 - pkg:swift/github.com/swiftlang/swift-syntax@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-syntax@swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a
+- pkg:swift/github.com/swiftlang/swift-syntax@swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-syntax@xcode11-beta1

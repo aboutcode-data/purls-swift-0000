@@ -516,6 +516,8 @@
 - pkg:swift/github.com/swiftlang/swift-testing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-05-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-testing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a
 - pkg:swift/github.com/swiftlang/swift-testing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-testing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a
+- pkg:swift/github.com/swiftlang/swift-testing@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-testing@swift-DEVELOPMENT-SNAPSHOT-2024-08-26-a
 - pkg:swift/github.com/swiftlang/swift-testing@swift-DEVELOPMENT-SNAPSHOT-2024-08-26-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-testing@swift-DEVELOPMENT-SNAPSHOT-2024-08-28-a
@@ -902,3 +904,5 @@
 - pkg:swift/github.com/swiftlang/swift-testing@swift-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-testing@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a
 - pkg:swift/github.com/swiftlang/swift-testing@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-testing@swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a
+- pkg:swift/github.com/swiftlang/swift-testing@swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a%5E%7B%7D
