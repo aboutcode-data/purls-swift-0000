@@ -519,6 +519,8 @@
 - pkg:swift/github.com/RevenueCat/purchases-ios@5.108.0%5E%7B%7D
 - pkg:swift/github.com/RevenueCat/purchases-ios@5.108.1
 - pkg:swift/github.com/RevenueCat/purchases-ios@5.108.1%5E%7B%7D
+- pkg:swift/github.com/RevenueCat/purchases-ios@5.109.0
+- pkg:swift/github.com/RevenueCat/purchases-ios@5.109.0%5E%7B%7D
 - pkg:swift/github.com/RevenueCat/purchases-ios@5.11.0
 - pkg:swift/github.com/RevenueCat/purchases-ios@5.11.0%5E%7B%7D
 - pkg:swift/github.com/RevenueCat/purchases-ios@5.12.0
