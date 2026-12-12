@@ -48,6 +48,8 @@
 - pkg:swift/github.com/quran/quran-ios@3.1.0%5E%7B%7D
 - pkg:swift/github.com/quran/quran-ios@3.1.1
 - pkg:swift/github.com/quran/quran-ios@3.1.1%5E%7B%7D
+- pkg:swift/github.com/quran/quran-ios@3.1.2
+- pkg:swift/github.com/quran/quran-ios@3.1.2%5E%7B%7D
 - pkg:swift/github.com/quran/quran-ios@v1.0.0
 - pkg:swift/github.com/quran/quran-ios@v1.0.0%5E%7B%7D
 - pkg:swift/github.com/quran/quran-ios@v1.0.1
