@@ -439,4 +439,5 @@
 - pkg:swift/github.com/getditto/DittoSwiftPackage@5.3.0-rc.5
 - pkg:swift/github.com/getditto/DittoSwiftPackage@5.4.0-dev-weekly.20261129.3410
 - pkg:swift/github.com/getditto/DittoSwiftPackage@5.4.0-dev-weekly.20261206.3507
+- pkg:swift/github.com/getditto/DittoSwiftPackage@5.4.0-preview.1
 - pkg:swift/github.com/getditto/DittoSwiftPackage@ckage-publish-4.1
