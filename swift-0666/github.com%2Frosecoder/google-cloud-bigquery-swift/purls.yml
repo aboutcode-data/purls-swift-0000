@@ -8,6 +8,7 @@
 - pkg:swift/github.com/rosecoder/google-cloud-bigquery-swift@0.0.16
 - pkg:swift/github.com/rosecoder/google-cloud-bigquery-swift@0.0.17
 - pkg:swift/github.com/rosecoder/google-cloud-bigquery-swift@0.0.18
+- pkg:swift/github.com/rosecoder/google-cloud-bigquery-swift@0.0.19
 - pkg:swift/github.com/rosecoder/google-cloud-bigquery-swift@0.0.2
 - pkg:swift/github.com/rosecoder/google-cloud-bigquery-swift@0.0.3
 - pkg:swift/github.com/rosecoder/google-cloud-bigquery-swift@0.0.4
