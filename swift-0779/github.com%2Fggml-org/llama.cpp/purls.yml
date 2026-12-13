@@ -2397,6 +2397,7 @@
 - pkg:swift/github.com/ggml-org/llama.cpp@b1320
 - pkg:swift/github.com/ggml-org/llama.cpp@b13209
 - pkg:swift/github.com/ggml-org/llama.cpp@b1321
+- pkg:swift/github.com/ggml-org/llama.cpp@b13235
 - pkg:swift/github.com/ggml-org/llama.cpp@b1324
 - pkg:swift/github.com/ggml-org/llama.cpp@b1326
 - pkg:swift/github.com/ggml-org/llama.cpp@b1327
