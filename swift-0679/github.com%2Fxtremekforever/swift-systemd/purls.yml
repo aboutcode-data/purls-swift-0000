@@ -15,3 +15,4 @@
 - pkg:swift/github.com/xtremekforever/swift-systemd@0.4.1
 - pkg:swift/github.com/xtremekforever/swift-systemd@0.5.0
 - pkg:swift/github.com/xtremekforever/swift-systemd@0.5.1
+- pkg:swift/github.com/xtremekforever/swift-systemd@0.6.0
