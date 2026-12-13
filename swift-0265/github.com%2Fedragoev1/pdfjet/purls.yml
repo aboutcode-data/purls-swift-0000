@@ -2,6 +2,12 @@
 - pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.1%5E%7B%7D
 - pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.3
 - pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.3%5E%7B%7D
+- pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.5
+- pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.5%5E%7B%7D
+- pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.6
+- pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.6%5E%7B%7D
+- pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.7
+- pkg:swift/github.com/edragoev1/pdfjet@harfbuzz/v9.2.7%5E%7B%7D
 - pkg:swift/github.com/edragoev1/pdfjet@v7.06.0
 - pkg:swift/github.com/edragoev1/pdfjet@v7.06.1
 - pkg:swift/github.com/edragoev1/pdfjet@v7.06.5
@@ -36,3 +42,9 @@
 - pkg:swift/github.com/edragoev1/pdfjet@v9.2.1%5E%7B%7D
 - pkg:swift/github.com/edragoev1/pdfjet@v9.2.3
 - pkg:swift/github.com/edragoev1/pdfjet@v9.2.3%5E%7B%7D
+- pkg:swift/github.com/edragoev1/pdfjet@v9.2.5
+- pkg:swift/github.com/edragoev1/pdfjet@v9.2.5%5E%7B%7D
+- pkg:swift/github.com/edragoev1/pdfjet@v9.2.6
+- pkg:swift/github.com/edragoev1/pdfjet@v9.2.6%5E%7B%7D
+- pkg:swift/github.com/edragoev1/pdfjet@v9.2.7
+- pkg:swift/github.com/edragoev1/pdfjet@v9.2.7%5E%7B%7D
