@@ -2989,6 +2989,8 @@
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-08-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-09-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-llbuild@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-10-a
+- pkg:swift/github.com/swiftlang/swift-llbuild@swift-6.5.x-DEVELOPMENT-SNAPSHOT-2026-12-10-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-DEVELOPMENT-SNAPSHOT-2016-01-25-a
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-DEVELOPMENT-SNAPSHOT-2016-01-25-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-DEVELOPMENT-SNAPSHOT-2016-02-03-a
@@ -6071,3 +6073,5 @@
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-DEVELOPMENT-SNAPSHOT-2026-12-09-a%5E%7B%7D
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a
 - pkg:swift/github.com/swiftlang/swift-llbuild@swift-DEVELOPMENT-SNAPSHOT-2026-12-10-a%5E%7B%7D
+- pkg:swift/github.com/swiftlang/swift-llbuild@swift-DEVELOPMENT-SNAPSHOT-2026-12-11-a
+- pkg:swift/github.com/swiftlang/swift-llbuild@swift-DEVELOPMENT-SNAPSHOT-2026-12-11-a%5E%7B%7D
