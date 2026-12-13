@@ -24,3 +24,5 @@
 - pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v2
 - pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v3
 - pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v4
+- pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v5-beta.1
+- pkg:swift/github.com/azooKey/AzooKeyKanaKanjiConverter@zenz-backend-v5-beta.1%5E%7B%7D
