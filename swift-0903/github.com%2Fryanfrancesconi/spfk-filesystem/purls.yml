@@ -32,6 +32,8 @@
 - pkg:swift/github.com/ryanfrancesconi/spfk-filesystem@1.16.0%5E%7B%7D
 - pkg:swift/github.com/ryanfrancesconi/spfk-filesystem@1.17.0
 - pkg:swift/github.com/ryanfrancesconi/spfk-filesystem@1.17.0%5E%7B%7D
+- pkg:swift/github.com/ryanfrancesconi/spfk-filesystem@1.17.1
+- pkg:swift/github.com/ryanfrancesconi/spfk-filesystem@1.17.1%5E%7B%7D
 - pkg:swift/github.com/ryanfrancesconi/spfk-filesystem@1.2.0
 - pkg:swift/github.com/ryanfrancesconi/spfk-filesystem@1.2.1
 - pkg:swift/github.com/ryanfrancesconi/spfk-filesystem@1.2.2
