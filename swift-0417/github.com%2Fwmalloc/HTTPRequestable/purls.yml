@@ -87,3 +87,4 @@
 - pkg:swift/github.com/wmalloc/HTTPRequestable@0.9.0
 - pkg:swift/github.com/wmalloc/HTTPRequestable@0.90.0
 - pkg:swift/github.com/wmalloc/HTTPRequestable@1.0.0
+- pkg:swift/github.com/wmalloc/HTTPRequestable@1.1.0
