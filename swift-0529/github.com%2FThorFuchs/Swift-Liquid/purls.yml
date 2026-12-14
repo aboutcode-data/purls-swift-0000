@@ -12,3 +12,14 @@
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@2.0.0%5E%7B%7D
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@3.0.0
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@3.0.0%5E%7B%7D
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/branch-conformance-render-name-errors
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/branch-q1-tsan-worker-probe
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/branch-rc1-foundation-regex
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/perf-caller-date-study
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/perf-date-optimizations-study
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/perf-date-recognition-study
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/perf-date-trace-attachment
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/perf-date-trace-capture-scope
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/perf-date-trace-plan
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/perf-parser-operations-study
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/perf-recurring-date-study
