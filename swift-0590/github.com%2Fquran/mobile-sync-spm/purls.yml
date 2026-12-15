@@ -62,3 +62,4 @@
 - pkg:swift/github.com/quran/mobile-sync-spm@v0.4.7
 - pkg:swift/github.com/quran/mobile-sync-spm@v0.4.8
 - pkg:swift/github.com/quran/mobile-sync-spm@v0.4.9
+- pkg:swift/github.com/quran/mobile-sync-spm@v0.5.0
