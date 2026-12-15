@@ -725,6 +725,8 @@
 - pkg:swift/github.com/SwiftPackageIndex/SwiftPackageIndex-Server@2.128.0
 - pkg:swift/github.com/SwiftPackageIndex/SwiftPackageIndex-Server@2.128.0%5E%7B%7D
 - pkg:swift/github.com/SwiftPackageIndex/SwiftPackageIndex-Server@2.128.1
+- pkg:swift/github.com/SwiftPackageIndex/SwiftPackageIndex-Server@2.128.10
+- pkg:swift/github.com/SwiftPackageIndex/SwiftPackageIndex-Server@2.128.10%5E%7B%7D
 - pkg:swift/github.com/SwiftPackageIndex/SwiftPackageIndex-Server@2.128.2
 - pkg:swift/github.com/SwiftPackageIndex/SwiftPackageIndex-Server@2.128.3
 - pkg:swift/github.com/SwiftPackageIndex/SwiftPackageIndex-Server@2.128.3%5E%7B%7D
