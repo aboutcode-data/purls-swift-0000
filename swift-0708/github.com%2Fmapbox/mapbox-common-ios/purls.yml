@@ -94,6 +94,7 @@
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v23.13.0
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v23.13.1
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v23.13.2
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v23.13.3
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v23.2.0
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v23.2.0-beta.1
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v23.2.0-rc.1
@@ -1510,6 +1511,9 @@
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-SNAPSHOT-12-01--13-39.git-32f41cd
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-SNAPSHOT-12-10--13-27.git-771a84e
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-SNAPSHOT-12-10--16-25.git-b72c04f
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-SNAPSHOT-12-14--09-00.git-ec0a40a
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-SNAPSHOT-12-14--12-56.git-34dfbda
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-SNAPSHOT-12-14--13-47.git-ce0689e
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-rc.1
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-rc.1-SNAPSHOT-12-04--13-22.git-1d99f50
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-rc.1-SNAPSHOT-12-07--17-04.git-168fc20
@@ -1542,6 +1546,10 @@
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.38.0-SNAPSHOT-12-11--01-30.git-6546994
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.38.0-SNAPSHOT-12-12--01-29.git-f160db5
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.38.0-SNAPSHOT-12-14--01-32.git-6ef5ee8
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.38.0-rc.1
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.39.0-SNAPSHOT-12-14--11-20.git-ad7788f
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.39.0-SNAPSHOT-12-14--15-36.git-f0a66cd
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.39.0-SNAPSHOT-12-15--01-29.git-1716273
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.4.0
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.4.0-beta.1
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.4.0-beta.2
