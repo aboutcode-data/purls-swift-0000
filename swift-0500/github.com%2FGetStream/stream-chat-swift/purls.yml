@@ -253,6 +253,7 @@
 - pkg:swift/github.com/GetStream/stream-chat-swift@4.102.0
 - pkg:swift/github.com/GetStream/stream-chat-swift@4.102.1
 - pkg:swift/github.com/GetStream/stream-chat-swift@4.103.0
+- pkg:swift/github.com/GetStream/stream-chat-swift@4.104.0
 - pkg:swift/github.com/GetStream/stream-chat-swift@4.11.0
 - pkg:swift/github.com/GetStream/stream-chat-swift@4.12.0
 - pkg:swift/github.com/GetStream/stream-chat-swift@4.13.0
