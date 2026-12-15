@@ -111,3 +111,4 @@
 - pkg:swift/github.com/square/Blueprint@6.8.2
 - pkg:swift/github.com/square/Blueprint@6.8.3
 - pkg:swift/github.com/square/Blueprint@7.0.0
+- pkg:swift/github.com/square/Blueprint@7.1.0
