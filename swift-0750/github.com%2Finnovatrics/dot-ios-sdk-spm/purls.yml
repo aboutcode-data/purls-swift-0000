@@ -131,6 +131,8 @@
 - pkg:swift/github.com/innovatrics/dot-ios-sdk-spm@9.10.0%5E%7B%7D
 - pkg:swift/github.com/innovatrics/dot-ios-sdk-spm@9.11.0
 - pkg:swift/github.com/innovatrics/dot-ios-sdk-spm@9.11.0%5E%7B%7D
+- pkg:swift/github.com/innovatrics/dot-ios-sdk-spm@9.12.0
+- pkg:swift/github.com/innovatrics/dot-ios-sdk-spm@9.12.0%5E%7B%7D
 - pkg:swift/github.com/innovatrics/dot-ios-sdk-spm@9.2.0
 - pkg:swift/github.com/innovatrics/dot-ios-sdk-spm@9.2.0%5E%7B%7D
 - pkg:swift/github.com/innovatrics/dot-ios-sdk-spm@9.2.1
