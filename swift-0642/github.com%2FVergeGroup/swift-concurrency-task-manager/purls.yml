@@ -19,3 +19,5 @@
 - pkg:swift/github.com/VergeGroup/swift-concurrency-task-manager@3.2.0
 - pkg:swift/github.com/VergeGroup/swift-concurrency-task-manager@3.3.0
 - pkg:swift/github.com/VergeGroup/swift-concurrency-task-manager@3.4.0
+- pkg:swift/github.com/VergeGroup/swift-concurrency-task-manager@3.5.0
+- pkg:swift/github.com/VergeGroup/swift-concurrency-task-manager@4.0.0
