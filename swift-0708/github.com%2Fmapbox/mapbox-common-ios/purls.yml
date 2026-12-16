@@ -1521,6 +1521,7 @@
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-rc.1-SNAPSHOT-12-07--21-21.git-0b9c567
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-rc.2
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.0-rc.2-SNAPSHOT-12-09--08-10.git-832c0c2
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.37.1
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.38.0-SNAPSHOT-11-30--11-47.git-6767981
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.38.0-SNAPSHOT-12-01--12-26.git-3011759
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.38.0-SNAPSHOT-12-01--14-42.git-49fb8a3
@@ -1550,6 +1551,8 @@
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.39.0-SNAPSHOT-12-14--11-20.git-ad7788f
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.39.0-SNAPSHOT-12-14--15-36.git-f0a66cd
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.39.0-SNAPSHOT-12-15--01-29.git-1716273
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.39.0-SNAPSHOT-12-15--10-25.git-233c6f2
+- pkg:swift/github.com/mapbox/mapbox-common-ios@v24.39.0-SNAPSHOT-12-16--01-23.git-178159d
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.4.0
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.4.0-beta.1
 - pkg:swift/github.com/mapbox/mapbox-common-ios@v24.4.0-beta.2
