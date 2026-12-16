@@ -46,3 +46,4 @@
 - pkg:swift/github.com/situmtech/situm-sdk-spm@3.42.2
 - pkg:swift/github.com/situmtech/situm-sdk-spm@3.42.3
 - pkg:swift/github.com/situmtech/situm-sdk-spm@3.42.4
+- pkg:swift/github.com/situmtech/situm-sdk-spm@3.43.0
