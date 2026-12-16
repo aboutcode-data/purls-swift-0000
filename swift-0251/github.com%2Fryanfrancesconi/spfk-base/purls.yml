@@ -39,6 +39,8 @@
 - pkg:swift/github.com/ryanfrancesconi/spfk-base@1.18.0%5E%7B%7D
 - pkg:swift/github.com/ryanfrancesconi/spfk-base@1.18.1
 - pkg:swift/github.com/ryanfrancesconi/spfk-base@1.18.1%5E%7B%7D
+- pkg:swift/github.com/ryanfrancesconi/spfk-base@1.19.0
+- pkg:swift/github.com/ryanfrancesconi/spfk-base@1.19.0%5E%7B%7D
 - pkg:swift/github.com/ryanfrancesconi/spfk-base@1.2.0
 - pkg:swift/github.com/ryanfrancesconi/spfk-base@1.2.1
 - pkg:swift/github.com/ryanfrancesconi/spfk-base@1.2.2
