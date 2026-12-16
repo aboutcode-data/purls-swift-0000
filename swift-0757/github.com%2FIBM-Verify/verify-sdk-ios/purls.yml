@@ -14,3 +14,4 @@
 - pkg:swift/github.com/IBM-Verify/verify-sdk-ios@v3.1.5
 - pkg:swift/github.com/IBM-Verify/verify-sdk-ios@v3.1.6
 - pkg:swift/github.com/IBM-Verify/verify-sdk-ios@v3.1.7
+- pkg:swift/github.com/IBM-Verify/verify-sdk-ios@v3.2.0
