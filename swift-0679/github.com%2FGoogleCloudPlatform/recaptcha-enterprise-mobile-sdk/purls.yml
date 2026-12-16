@@ -6,6 +6,7 @@
 - pkg:swift/github.com/GoogleCloudPlatform/recaptcha-enterprise-mobile-sdk@18.1.0
 - pkg:swift/github.com/GoogleCloudPlatform/recaptcha-enterprise-mobile-sdk@18.1.1
 - pkg:swift/github.com/GoogleCloudPlatform/recaptcha-enterprise-mobile-sdk@18.1.2
+- pkg:swift/github.com/GoogleCloudPlatform/recaptcha-enterprise-mobile-sdk@18.10.0
 - pkg:swift/github.com/GoogleCloudPlatform/recaptcha-enterprise-mobile-sdk@18.10.0-beta01
 - pkg:swift/github.com/GoogleCloudPlatform/recaptcha-enterprise-mobile-sdk@18.2.0
 - pkg:swift/github.com/GoogleCloudPlatform/recaptcha-enterprise-mobile-sdk@18.2.1
