@@ -28,6 +28,8 @@
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@eventbus/v0.52.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@eventbus/v0.53.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@eventbus/v0.54.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@eventbus/v0.56.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@eventbus/v0.56.1
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@go/v0.33.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@go/v0.34.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@go/v0.35.0
@@ -78,6 +80,8 @@
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@go/v0.52.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@go/v0.53.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@go/v0.54.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@go/v0.56.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@go/v0.56.1
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@kafka/v0.39.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@kafka/v0.40.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@kafka/v0.41.0
@@ -108,6 +112,8 @@
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@kafka/v0.52.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@kafka/v0.53.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@kafka/v0.54.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@kafka/v0.56.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@kafka/v0.56.1
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.1.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.10.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.11.0
@@ -220,6 +226,8 @@
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.52.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.53.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.54.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.56.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.56.1
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.6.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.6.0%5E%7B%7D
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@v0.7.0
@@ -277,3 +285,5 @@
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@webrtc/go/v0.52.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@webrtc/go/v0.53.0
 - pkg:swift/github.com/browser-grpc/grpc-over-datachannels@webrtc/go/v0.54.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@webrtc/go/v0.56.0
+- pkg:swift/github.com/browser-grpc/grpc-over-datachannels@webrtc/go/v0.56.1
