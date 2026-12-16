@@ -204,3 +204,4 @@
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5495-nightly
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5497-rc
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5498-rc
+- pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5502-rc
