@@ -1,1 +1,2 @@
-- pkg:swift/github.com/Federis-AI/federis-edge-community@0.1.0-preview.5
+- pkg:swift/github.com/Federis-AI/federis-edge-community@0.1.0
+- pkg:swift/github.com/Federis-AI/federis-edge-community@0.1.0%5E%7B%7D
