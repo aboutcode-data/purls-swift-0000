@@ -38,6 +38,7 @@
 - pkg:swift/github.com/regulaforensics/DocumentReaderBounds-Swift-Package@9.12.22124-rc
 - pkg:swift/github.com/regulaforensics/DocumentReaderBounds-Swift-Package@9.12.22150-rc
 - pkg:swift/github.com/regulaforensics/DocumentReaderBounds-Swift-Package@9.12.22173-rc
+- pkg:swift/github.com/regulaforensics/DocumentReaderBounds-Swift-Package@9.12.22194-rc
 - pkg:swift/github.com/regulaforensics/DocumentReaderBounds-Swift-Package@9.2.16328
 - pkg:swift/github.com/regulaforensics/DocumentReaderBounds-Swift-Package@9.3.16979
 - pkg:swift/github.com/regulaforensics/DocumentReaderBounds-Swift-Package@9.4.17644
