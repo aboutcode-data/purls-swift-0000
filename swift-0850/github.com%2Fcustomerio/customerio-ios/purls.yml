@@ -226,5 +226,6 @@
 - pkg:swift/github.com/customerio/customerio-ios@5.5.0
 - pkg:swift/github.com/customerio/customerio-ios@5.6.0
 - pkg:swift/github.com/customerio/customerio-ios@5.6.1
+- pkg:swift/github.com/customerio/customerio-ios@5.6.2
 - pkg:swift/github.com/customerio/customerio-ios@v0.0.1-test-20250515103845
 - pkg:swift/github.com/customerio/customerio-ios@v0.0.1-test-20250515103845%5E%7B%7D
