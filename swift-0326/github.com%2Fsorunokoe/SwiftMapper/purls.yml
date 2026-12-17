@@ -39,3 +39,4 @@
 - pkg:swift/github.com/sorunokoe/SwiftMapper@2.8.0
 - pkg:swift/github.com/sorunokoe/SwiftMapper@2.8.0%5E%7B%7D
 - pkg:swift/github.com/sorunokoe/SwiftMapper@2.9.0
+- pkg:swift/github.com/sorunokoe/SwiftMapper@3.0.0
