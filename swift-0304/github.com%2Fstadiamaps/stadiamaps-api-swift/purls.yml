@@ -20,3 +20,4 @@
 - pkg:swift/github.com/stadiamaps/stadiamaps-api-swift@7.0.2
 - pkg:swift/github.com/stadiamaps/stadiamaps-api-swift@8.0.0
 - pkg:swift/github.com/stadiamaps/stadiamaps-api-swift@8.1.0
+- pkg:swift/github.com/stadiamaps/stadiamaps-api-swift@9.0.0
