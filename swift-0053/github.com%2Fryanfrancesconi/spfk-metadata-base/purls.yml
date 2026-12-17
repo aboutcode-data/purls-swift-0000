@@ -61,3 +61,5 @@
 - pkg:swift/github.com/ryanfrancesconi/spfk-metadata-base@3.1.0%5E%7B%7D
 - pkg:swift/github.com/ryanfrancesconi/spfk-metadata-base@3.1.1
 - pkg:swift/github.com/ryanfrancesconi/spfk-metadata-base@3.1.1%5E%7B%7D
+- pkg:swift/github.com/ryanfrancesconi/spfk-metadata-base@3.1.2
+- pkg:swift/github.com/ryanfrancesconi/spfk-metadata-base@3.1.2%5E%7B%7D
