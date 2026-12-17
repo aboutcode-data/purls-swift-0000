@@ -1666,6 +1666,8 @@
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.85
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.86
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.87
+- pkg:swift/github.com/tuist/tuist@4.221.0-canary.88
+- pkg:swift/github.com/tuist/tuist@4.221.0-canary.89
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.9
 - pkg:swift/github.com/tuist/tuist@4.23.0
 - pkg:swift/github.com/tuist/tuist@4.24.0
@@ -2981,6 +2983,7 @@
 - pkg:swift/github.com/tuist/tuist@gradle%400.3.0
 - pkg:swift/github.com/tuist/tuist@gradle%400.30.0
 - pkg:swift/github.com/tuist/tuist@gradle%400.31.0
+- pkg:swift/github.com/tuist/tuist@gradle%400.32.0
 - pkg:swift/github.com/tuist/tuist@gradle%400.4.0
 - pkg:swift/github.com/tuist/tuist@gradle%400.5.0
 - pkg:swift/github.com/tuist/tuist@gradle%400.5.1
@@ -7585,6 +7588,9 @@
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.84
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.85
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.86
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.87
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.88
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.89
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.9
 - pkg:swift/github.com/tuist/tuist@server%401.37.0
 - pkg:swift/github.com/tuist/tuist@server%401.38.0
