@@ -30,3 +30,4 @@
 - pkg:swift/github.com/eSimplified/esimplified-ios-sdk@2.5.0
 - pkg:swift/github.com/eSimplified/esimplified-ios-sdk@2.6.0
 - pkg:swift/github.com/eSimplified/esimplified-ios-sdk@3.0.0
+- pkg:swift/github.com/eSimplified/esimplified-ios-sdk@4.0.0
