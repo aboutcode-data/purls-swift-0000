@@ -41,8 +41,6 @@
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.4.5062
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.4.5261
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.4.5326
-- pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5115-nightly
-- pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5116-rc
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5120-nightly
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5121-rc
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5124-nightly
@@ -174,6 +172,8 @@
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5496-rc
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5503-nightly
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5505-rc
+- pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5510-nightly
+- pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.5.5512-rc
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5411-nightly
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5413-rc
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5426-rc
@@ -209,3 +209,6 @@
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5504-nightly
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5506-rc
 - pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5507-rc
+- pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5511-nightly
+- pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5513-rc
+- pkg:swift/github.com/regulaforensics/FaceSDK-Swift-Package@8.6.5514-rc
