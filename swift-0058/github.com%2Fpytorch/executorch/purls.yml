@@ -153,7 +153,6 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/metal/24105
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/23359
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/24105
-- pkg:swift/github.com/pytorch/executorch@ciflow/mlx/26301
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/26707
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/26991
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/26992
@@ -168,6 +167,9 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/25308
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/25722
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/26722
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/27057
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/27063
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk-arm/27065
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/0015c766b033b2f6cdaa314dd0f51c817eeb3e76
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/0061fd29914b9fdbc5b275b165f15db8e82bd844
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/00f06544be6b674f2ce8c1a746b76f23cf585d21
@@ -269,7 +271,6 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/240db843324e667f0374f290f9b0cd66815aaadd
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/24105
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/24134
-- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/24186
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/24204
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/24675
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/24751
@@ -292,6 +293,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/26327
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/2659
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/26b4f5dd49dccf7ed87328631b81cb1cb8689575
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/27060
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/2720
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/2730
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/273cb33024065d5d7d7f4db0932bec846af4a213
