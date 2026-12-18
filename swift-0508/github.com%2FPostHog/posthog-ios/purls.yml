@@ -770,6 +770,10 @@
 - pkg:swift/github.com/PostHog/posthog-ios@4.5.1%5E%7B%7D
 - pkg:swift/github.com/PostHog/posthog-ios@4.5.10
 - pkg:swift/github.com/PostHog/posthog-ios@4.5.10%5E%7B%7D
+- pkg:swift/github.com/PostHog/posthog-ios@4.5.11
+- pkg:swift/github.com/PostHog/posthog-ios@4.5.11%5E%7B%7D
+- pkg:swift/github.com/PostHog/posthog-ios@4.5.12
+- pkg:swift/github.com/PostHog/posthog-ios@4.5.12%5E%7B%7D
 - pkg:swift/github.com/PostHog/posthog-ios@4.5.2
 - pkg:swift/github.com/PostHog/posthog-ios@4.5.2%5E%7B%7D
 - pkg:swift/github.com/PostHog/posthog-ios@4.5.3
