@@ -48,6 +48,8 @@
 - pkg:swift/github.com/bookingcom/perfsuite-ios@1.12.5%5E%7B%7D
 - pkg:swift/github.com/bookingcom/perfsuite-ios@1.12.6
 - pkg:swift/github.com/bookingcom/perfsuite-ios@1.12.6%5E%7B%7D
+- pkg:swift/github.com/bookingcom/perfsuite-ios@1.12.7
+- pkg:swift/github.com/bookingcom/perfsuite-ios@1.12.7%5E%7B%7D
 - pkg:swift/github.com/bookingcom/perfsuite-ios@1.2.1
 - pkg:swift/github.com/bookingcom/perfsuite-ios@1.2.1%5E%7B%7D
 - pkg:swift/github.com/bookingcom/perfsuite-ios@1.2.2
