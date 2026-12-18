@@ -24,6 +24,7 @@
 - pkg:swift/github.com/a2ui-project/a2ui@npm/markdown-it/v0.2.6
 - pkg:swift/github.com/a2ui-project/a2ui@npm/react/v0.17.0
 - pkg:swift/github.com/a2ui-project/a2ui@npm/react/v0.17.1
+- pkg:swift/github.com/a2ui-project/a2ui@npm/sandbox/v0.1.0
 - pkg:swift/github.com/a2ui-project/a2ui@npm/web_core/v0.17.0
 - pkg:swift/github.com/a2ui-project/a2ui@npm/web_core/v0.18.0
 - pkg:swift/github.com/a2ui-project/a2ui@python/a2ui-a2a/v0.1.0
