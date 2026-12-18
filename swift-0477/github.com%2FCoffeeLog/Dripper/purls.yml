@@ -34,3 +34,9 @@
 - pkg:swift/github.com/CoffeeLog/Dripper@0.4.0%5E%7B%7D
 - pkg:swift/github.com/CoffeeLog/Dripper@0.5.0
 - pkg:swift/github.com/CoffeeLog/Dripper@0.5.0%5E%7B%7D
+- pkg:swift/github.com/CoffeeLog/Dripper@1.0.0
+- pkg:swift/github.com/CoffeeLog/Dripper@1.0.0%5E%7B%7D
+- pkg:swift/github.com/CoffeeLog/Dripper@1.0.0-rc.1
+- pkg:swift/github.com/CoffeeLog/Dripper@1.0.0-rc.1%5E%7B%7D
+- pkg:swift/github.com/CoffeeLog/Dripper@1.1.0
+- pkg:swift/github.com/CoffeeLog/Dripper@1.1.0%5E%7B%7D
