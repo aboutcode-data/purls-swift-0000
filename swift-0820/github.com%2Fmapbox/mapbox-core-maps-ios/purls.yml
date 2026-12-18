@@ -1465,6 +1465,7 @@
 - pkg:swift/github.com/mapbox/mapbox-core-maps-ios@v11.39.0-SNAPSHOT-12-17--12-35.git-29c7134
 - pkg:swift/github.com/mapbox/mapbox-core-maps-ios@v11.39.0-SNAPSHOT-12-17--14-59.git-9f53c96
 - pkg:swift/github.com/mapbox/mapbox-core-maps-ios@v11.39.0-SNAPSHOT-12-17--15-57.git-c42222f
+- pkg:swift/github.com/mapbox/mapbox-core-maps-ios@v11.39.0-SNAPSHOT-12-18--01-24.git-f1c15dc
 - pkg:swift/github.com/mapbox/mapbox-core-maps-ios@v11.4.0
 - pkg:swift/github.com/mapbox/mapbox-core-maps-ios@v11.4.0-beta.1
 - pkg:swift/github.com/mapbox/mapbox-core-maps-ios@v11.4.0-beta.2
