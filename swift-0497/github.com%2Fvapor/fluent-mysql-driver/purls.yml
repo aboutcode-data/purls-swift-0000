@@ -92,3 +92,4 @@
 - pkg:swift/github.com/vapor/fluent-mysql-driver@4.7.0
 - pkg:swift/github.com/vapor/fluent-mysql-driver@4.7.1
 - pkg:swift/github.com/vapor/fluent-mysql-driver@4.8.0
+- pkg:swift/github.com/vapor/fluent-mysql-driver@4.9.0
