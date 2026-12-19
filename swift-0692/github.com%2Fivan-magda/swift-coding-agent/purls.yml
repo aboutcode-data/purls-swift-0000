@@ -1,0 +1,9 @@
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@00-bootstrap
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@01-agent-loop
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@02-tool-dispatch
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@03-todo-write
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@04-subagents
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@05-skill-loading
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@06-context-compaction
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@07-task-system
+- pkg:swift/github.com/ivan-magda/swift-coding-agent@08-background-tasks
