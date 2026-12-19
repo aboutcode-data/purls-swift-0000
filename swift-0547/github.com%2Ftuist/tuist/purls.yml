@@ -1590,6 +1590,7 @@
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.104
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.105
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.106
+- pkg:swift/github.com/tuist/tuist@4.221.0-canary.107
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.11
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.12
 - pkg:swift/github.com/tuist/tuist@4.221.0-canary.13
@@ -2086,6 +2087,7 @@
 - pkg:swift/github.com/tuist/tuist@atlas%400.143.0
 - pkg:swift/github.com/tuist/tuist@atlas%400.144.0
 - pkg:swift/github.com/tuist/tuist@atlas%400.145.0
+- pkg:swift/github.com/tuist/tuist@atlas%400.145.1
 - pkg:swift/github.com/tuist/tuist@atlas%400.15.0
 - pkg:swift/github.com/tuist/tuist@atlas%400.15.1
 - pkg:swift/github.com/tuist/tuist@atlas%400.16.0
@@ -7647,7 +7649,16 @@
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.145
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.146
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.147
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.148
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.149
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.15
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.150
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.151
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.152
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.153
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.154
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.155
+- pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.156
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.16
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.17
 - pkg:swift/github.com/tuist/tuist@server%401.363.0-canary.18
@@ -7981,6 +7992,7 @@
 - pkg:swift/github.com/tuist/tuist@tuist-ex%401.7.4
 - pkg:swift/github.com/tuist/tuist@tuist-ex%401.7.5
 - pkg:swift/github.com/tuist/tuist@tuist-ex%401.7.6
+- pkg:swift/github.com/tuist/tuist@tuist-ex%401.8.0
 - pkg:swift/github.com/tuist/tuist@verification/dashboard-loading-a98c6b00c3
 - pkg:swift/github.com/tuist/tuist@xcresult-processor-image%400.1.0
 - pkg:swift/github.com/tuist/tuist@xcresult-processor-image%400.10.0
