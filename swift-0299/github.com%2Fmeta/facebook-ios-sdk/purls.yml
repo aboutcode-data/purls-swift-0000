@@ -326,6 +326,7 @@
 - pkg:swift/github.com/meta/facebook-ios-sdk@v18.1.1
 - pkg:swift/github.com/meta/facebook-ios-sdk@v19.0.0
 - pkg:swift/github.com/meta/facebook-ios-sdk@v19.0.1
+- pkg:swift/github.com/meta/facebook-ios-sdk@v19.1.0
 - pkg:swift/github.com/meta/facebook-ios-sdk@v4.39.1
 - pkg:swift/github.com/meta/facebook-ios-sdk@v4.39.1%5E%7B%7D
 - pkg:swift/github.com/meta/facebook-ios-sdk@v4.40.0
