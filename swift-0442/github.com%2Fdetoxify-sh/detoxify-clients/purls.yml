@@ -5,6 +5,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dart/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dart/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dart/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@dart/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@dart/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@dart/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@dart/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v1.0.3
@@ -12,6 +16,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@dotnet/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v1.0.3
@@ -19,6 +27,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@elixir/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v1.0.3
@@ -26,6 +38,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@go/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v1.0.3
@@ -33,6 +49,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@java/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v1.0.3
@@ -40,6 +60,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@node/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v1.0.3
@@ -47,6 +71,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@python/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v1.0.3
@@ -54,6 +82,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@ruby/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v1.0.3
@@ -61,6 +93,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@rust/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v1.0.3
@@ -68,6 +104,10 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@shell/v2.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@v1.0.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@v1.0.2
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@v1.0.3
@@ -75,3 +115,7 @@
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@v1.1.0
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@v1.1.1
 - pkg:swift/github.com/detoxify-sh/detoxify-clients@v1.2.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@v2.0.0
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@v2.0.1
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@v2.0.2
+- pkg:swift/github.com/detoxify-sh/detoxify-clients@v2.1.0
