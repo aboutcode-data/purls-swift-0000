@@ -101,3 +101,5 @@
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.2971-rc
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.2973-nightly
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.2974-rc
+- pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.2977-nightly
+- pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.2978-rc
