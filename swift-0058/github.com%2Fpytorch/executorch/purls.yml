@@ -149,7 +149,6 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/23504
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/25757
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/26189
-- pkg:swift/github.com/pytorch/executorch@ciflow/docker/26391
 - pkg:swift/github.com/pytorch/executorch@ciflow/metal/24105
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/23359
 - pkg:swift/github.com/pytorch/executorch@ciflow/mlx/24105
