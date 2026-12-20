@@ -124,6 +124,7 @@
 - pkg:swift/github.com/regulaforensics/DocumentReader-Swift-Package@9.12.7613-nightly
 - pkg:swift/github.com/regulaforensics/DocumentReader-Swift-Package@9.12.7614-rc
 - pkg:swift/github.com/regulaforensics/DocumentReader-Swift-Package@9.12.7616-rc
+- pkg:swift/github.com/regulaforensics/DocumentReader-Swift-Package@9.12.7617-rc
 - pkg:swift/github.com/regulaforensics/DocumentReader-Swift-Package@9.2.5911
 - pkg:swift/github.com/regulaforensics/DocumentReader-Swift-Package@9.2.5958
 - pkg:swift/github.com/regulaforensics/DocumentReader-Swift-Package@9.3.6137
