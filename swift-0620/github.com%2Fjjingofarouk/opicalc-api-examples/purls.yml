@@ -1,0 +1,11 @@
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@airflow-provider-v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@anythingllm-v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@budibase-v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@claude-desktop-v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@dify-v0.1.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@dotnet-v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@framework-connectors-v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@go-sdk/v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@ruby-v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@v1.0.0
+- pkg:swift/github.com/jjingofarouk/opicalc-api-examples@vscode-v0.1.0
