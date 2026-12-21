@@ -1,0 +1,5 @@
+- pkg:swift/github.com/vocaro/math-motif@v1.0.0
+- pkg:swift/github.com/vocaro/math-motif@v1.0.0%5E%7B%7D
+- pkg:swift/github.com/vocaro/math-motif@v1.1.0
+- pkg:swift/github.com/vocaro/math-motif@v2.0.0
+- pkg:swift/github.com/vocaro/math-motif@v2.0.1

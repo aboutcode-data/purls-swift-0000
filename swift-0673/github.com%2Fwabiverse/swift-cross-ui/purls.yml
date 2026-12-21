@@ -4,3 +4,5 @@
 - pkg:swift/github.com/wabiverse/swift-cross-ui@v0.11.0-wabi%5E%7B%7D
 - pkg:swift/github.com/wabiverse/swift-cross-ui@v0.11.0-wabi.1
 - pkg:swift/github.com/wabiverse/swift-cross-ui@v0.11.0-wabi.1%5E%7B%7D
+- pkg:swift/github.com/wabiverse/swift-cross-ui@v0.11.0-wabi.2
+- pkg:swift/github.com/wabiverse/swift-cross-ui@v0.11.0-wabi.2%5E%7B%7D
