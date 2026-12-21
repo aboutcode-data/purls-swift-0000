@@ -43,6 +43,7 @@
 - pkg:swift/github.com/crowdin/mobile-sdk-ios@1.16.0
 - pkg:swift/github.com/crowdin/mobile-sdk-ios@1.16.1
 - pkg:swift/github.com/crowdin/mobile-sdk-ios@1.17.0
+- pkg:swift/github.com/crowdin/mobile-sdk-ios@1.17.1
 - pkg:swift/github.com/crowdin/mobile-sdk-ios@1.2.0
 - pkg:swift/github.com/crowdin/mobile-sdk-ios@1.2.1
 - pkg:swift/github.com/crowdin/mobile-sdk-ios@1.2.2
