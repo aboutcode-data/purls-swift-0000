@@ -18,6 +18,7 @@
 - pkg:swift/github.com/meilisearch/meilisearch-swift@0.8.1
 - pkg:swift/github.com/meilisearch/meilisearch-swift@0.8.2
 - pkg:swift/github.com/meilisearch/meilisearch-swift@0.9.0
+- pkg:swift/github.com/meilisearch/meilisearch-swift@v0.18.0
 - pkg:swift/github.com/meilisearch/meilisearch-swift@v0.2.0
 - pkg:swift/github.com/meilisearch/meilisearch-swift@v0.3.0
 - pkg:swift/github.com/meilisearch/meilisearch-swift@v0.4.0
