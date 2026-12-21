@@ -83,6 +83,7 @@
 - pkg:swift/github.com/sendbird/sendbird-chat-sdk-ios@4.39.14
 - pkg:swift/github.com/sendbird/sendbird-chat-sdk-ios@4.39.15
 - pkg:swift/github.com/sendbird/sendbird-chat-sdk-ios@4.39.16
+- pkg:swift/github.com/sendbird/sendbird-chat-sdk-ios@4.39.17
 - pkg:swift/github.com/sendbird/sendbird-chat-sdk-ios@4.39.2
 - pkg:swift/github.com/sendbird/sendbird-chat-sdk-ios@4.39.3
 - pkg:swift/github.com/sendbird/sendbird-chat-sdk-ios@4.39.4
