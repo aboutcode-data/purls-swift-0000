@@ -139,9 +139,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/23712
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/24105
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/24677
-- pkg:swift/github.com/pytorch/executorch@ciflow/cuda/25425
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26327
-- pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26564
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26608
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26646
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/10955
@@ -281,7 +279,6 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25168
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25219
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25415
-- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25425
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/254635cf671f7eef7fa9f6aa0d130824c378be4d
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/25622
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/2576
