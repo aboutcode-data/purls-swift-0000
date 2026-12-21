@@ -26,4 +26,5 @@
 - pkg:swift/github.com/livekit/livekit-ffi-xcframework@0.2.0
 - pkg:swift/github.com/livekit/livekit-ffi-xcframework@0.2.1
 - pkg:swift/github.com/livekit/livekit-ffi-xcframework@0.2.2
+- pkg:swift/github.com/livekit/livekit-ffi-xcframework@0.20.0
 - pkg:swift/github.com/livekit/livekit-ffi-xcframework@0.3.0
