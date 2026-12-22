@@ -4,3 +4,5 @@
 - pkg:swift/github.com/qrcode-ai-com/qrcode-barcode-scanner-swift@0.12.2%5E%7B%7D
 - pkg:swift/github.com/qrcode-ai-com/qrcode-barcode-scanner-swift@0.12.3
 - pkg:swift/github.com/qrcode-ai-com/qrcode-barcode-scanner-swift@0.12.3%5E%7B%7D
+- pkg:swift/github.com/qrcode-ai-com/qrcode-barcode-scanner-swift@0.14.0
+- pkg:swift/github.com/qrcode-ai-com/qrcode-barcode-scanner-swift@0.14.0%5E%7B%7D
