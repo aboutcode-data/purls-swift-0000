@@ -20,3 +20,4 @@
 - pkg:swift/github.com/getsentry/sentry-apple-swiftybeaver@9.36.1
 - pkg:swift/github.com/getsentry/sentry-apple-swiftybeaver@9.37.0
 - pkg:swift/github.com/getsentry/sentry-apple-swiftybeaver@9.37.1
+- pkg:swift/github.com/getsentry/sentry-apple-swiftybeaver@9.38.0
