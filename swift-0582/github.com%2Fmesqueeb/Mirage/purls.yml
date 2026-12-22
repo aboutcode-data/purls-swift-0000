@@ -10,6 +10,8 @@
 - pkg:swift/github.com/mesqueeb/Mirage@v0.10.0%5E%7B%7D
 - pkg:swift/github.com/mesqueeb/Mirage@v0.10.1
 - pkg:swift/github.com/mesqueeb/Mirage@v0.10.1%5E%7B%7D
+- pkg:swift/github.com/mesqueeb/Mirage@v0.11.0
+- pkg:swift/github.com/mesqueeb/Mirage@v0.11.0%5E%7B%7D
 - pkg:swift/github.com/mesqueeb/Mirage@v0.2.0
 - pkg:swift/github.com/mesqueeb/Mirage@v0.2.0%5E%7B%7D
 - pkg:swift/github.com/mesqueeb/Mirage@v0.2.1
