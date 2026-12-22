@@ -26,3 +26,5 @@
 - pkg:swift/github.com/sinch/sinch-ios-sdk-spm@v5.46.4%5E%7B%7D
 - pkg:swift/github.com/sinch/sinch-ios-sdk-spm@v5.47.17
 - pkg:swift/github.com/sinch/sinch-ios-sdk-spm@v5.47.17%5E%7B%7D
+- pkg:swift/github.com/sinch/sinch-ios-sdk-spm@v5.49.9
+- pkg:swift/github.com/sinch/sinch-ios-sdk-spm@v5.49.9%5E%7B%7D
