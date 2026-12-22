@@ -54,6 +54,7 @@
 - pkg:swift/github.com/google-ai-edge/LiteRT-LM@0.22.0-nightly.20261218
 - pkg:swift/github.com/google-ai-edge/LiteRT-LM@0.22.0-nightly.20261219
 - pkg:swift/github.com/google-ai-edge/LiteRT-LM@0.22.0-nightly.20261220
+- pkg:swift/github.com/google-ai-edge/LiteRT-LM@0.22.0-nightly.20261221
 - pkg:swift/github.com/google-ai-edge/LiteRT-LM@v0.1.0-alpha
 - pkg:swift/github.com/google-ai-edge/LiteRT-LM@v0.10.1
 - pkg:swift/github.com/google-ai-edge/LiteRT-LM@v0.10.2
