@@ -32,3 +32,5 @@
 - pkg:swift/github.com/PhoneNumberKit/PhoneNumberKit@5.0.9%5E%7B%7D
 - pkg:swift/github.com/PhoneNumberKit/PhoneNumberKit@5.1.0
 - pkg:swift/github.com/PhoneNumberKit/PhoneNumberKit@5.1.0%5E%7B%7D
+- pkg:swift/github.com/PhoneNumberKit/PhoneNumberKit@5.1.1
+- pkg:swift/github.com/PhoneNumberKit/PhoneNumberKit@5.1.1%5E%7B%7D
