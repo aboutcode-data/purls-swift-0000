@@ -55,6 +55,7 @@
 - pkg:swift/github.com/OAuthSwift/OAuthSwift@2.1.2
 - pkg:swift/github.com/OAuthSwift/OAuthSwift@2.2.0
 - pkg:swift/github.com/OAuthSwift/OAuthSwift@3.0.0
+- pkg:swift/github.com/OAuthSwift/OAuthSwift@3.1.0
 - pkg:swift/github.com/OAuthSwift/OAuthSwift@Swift1.x
 - pkg:swift/github.com/OAuthSwift/OAuthSwift@v0.1.6
 - pkg:swift/github.com/OAuthSwift/OAuthSwift@v0.1.7
