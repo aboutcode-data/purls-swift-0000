@@ -63,6 +63,7 @@
 - pkg:swift/github.com/lynns-lab/XcodeMCPKit@v0.3.3
 - pkg:swift/github.com/lynns-lab/XcodeMCPKit@v0.3.4
 - pkg:swift/github.com/lynns-lab/XcodeMCPKit@v0.3.5
+- pkg:swift/github.com/lynns-lab/XcodeMCPKit@v0.30.0
 - pkg:swift/github.com/lynns-lab/XcodeMCPKit@v0.4.0
 - pkg:swift/github.com/lynns-lab/XcodeMCPKit@v0.4.0%5E%7B%7D
 - pkg:swift/github.com/lynns-lab/XcodeMCPKit@v0.4.1
