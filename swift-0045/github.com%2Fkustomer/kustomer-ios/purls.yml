@@ -56,6 +56,7 @@
 - pkg:swift/github.com/kustomer/kustomer-ios@2.9.0
 - pkg:swift/github.com/kustomer/kustomer-ios@27.0.0
 - pkg:swift/github.com/kustomer/kustomer-ios@27.0.1
+- pkg:swift/github.com/kustomer/kustomer-ios@27.0.2
 - pkg:swift/github.com/kustomer/kustomer-ios@3.0.0
 - pkg:swift/github.com/kustomer/kustomer-ios@3.1.0
 - pkg:swift/github.com/kustomer/kustomer-ios@3.1.1
