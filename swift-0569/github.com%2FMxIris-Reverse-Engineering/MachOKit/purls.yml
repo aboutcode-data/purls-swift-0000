@@ -162,6 +162,8 @@
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOKit@0.55.104%5E%7B%7D
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOKit@0.55.105
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOKit@0.55.105%5E%7B%7D
+- pkg:swift/github.com/MxIris-Reverse-Engineering/MachOKit@0.55.106
+- pkg:swift/github.com/MxIris-Reverse-Engineering/MachOKit@0.55.106%5E%7B%7D
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOKit@0.6.0
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOKit@0.6.0%5E%7B%7D
 - pkg:swift/github.com/MxIris-Reverse-Engineering/MachOKit@0.7.0
