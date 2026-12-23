@@ -60,6 +60,8 @@
 - pkg:swift/github.com/beeper/platform-imessage@v0.26.14
 - pkg:swift/github.com/beeper/platform-imessage@v0.26.15
 - pkg:swift/github.com/beeper/platform-imessage@v0.26.16
+- pkg:swift/github.com/beeper/platform-imessage@v0.26.17
+- pkg:swift/github.com/beeper/platform-imessage@v0.26.18
 - pkg:swift/github.com/beeper/platform-imessage@v0.26.2
 - pkg:swift/github.com/beeper/platform-imessage@v0.26.3
 - pkg:swift/github.com/beeper/platform-imessage@v0.26.4
