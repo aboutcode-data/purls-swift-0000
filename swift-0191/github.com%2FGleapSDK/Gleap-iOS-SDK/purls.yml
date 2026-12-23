@@ -96,6 +96,8 @@
 - pkg:swift/github.com/GleapSDK/Gleap-iOS-SDK@19.4.0
 - pkg:swift/github.com/GleapSDK/Gleap-iOS-SDK@19.5.0
 - pkg:swift/github.com/GleapSDK/Gleap-iOS-SDK@19.5.1
+- pkg:swift/github.com/GleapSDK/Gleap-iOS-SDK@20.0.0
+- pkg:swift/github.com/GleapSDK/Gleap-iOS-SDK@20.0.1
 - pkg:swift/github.com/GleapSDK/Gleap-iOS-SDK@6.0.0
 - pkg:swift/github.com/GleapSDK/Gleap-iOS-SDK@6.0.1
 - pkg:swift/github.com/GleapSDK/Gleap-iOS-SDK@6.0.10
