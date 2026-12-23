@@ -17,3 +17,4 @@
 - pkg:swift/github.com/Solenvo/sparrow@v1.2.1
 - pkg:swift/github.com/Solenvo/sparrow@v1.2.1%5E%7B%7D
 - pkg:swift/github.com/Solenvo/sparrow@v1.2.2
+- pkg:swift/github.com/Solenvo/sparrow@v1.3.0
