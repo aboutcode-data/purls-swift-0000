@@ -1,7 +1,9 @@
 - pkg:swift/github.com/tab-gl/aid-sdk@0.2.4
 - pkg:swift/github.com/tab-gl/aid-sdk@0.2.5
 - pkg:swift/github.com/tab-gl/aid-sdk@0.2.6
+- pkg:swift/github.com/tab-gl/aid-sdk@0.2.7
 - pkg:swift/github.com/tab-gl/aid-sdk@1.0
 - pkg:swift/github.com/tab-gl/aid-sdk@1.1
 - pkg:swift/github.com/tab-gl/aid-sdk@1.2
 - pkg:swift/github.com/tab-gl/aid-sdk@go/v0.2.6
+- pkg:swift/github.com/tab-gl/aid-sdk@go/v0.2.7
