@@ -7,3 +7,5 @@
 - pkg:swift/github.com/carsxe/carsxe-swift-package@v1.1.1
 - pkg:swift/github.com/carsxe/carsxe-swift-package@v1.4.0
 - pkg:swift/github.com/carsxe/carsxe-swift-package@v1.4.0%5E%7B%7D
+- pkg:swift/github.com/carsxe/carsxe-swift-package@v2.0.0
+- pkg:swift/github.com/carsxe/carsxe-swift-package@v2.0.0%5E%7B%7D
