@@ -1,3 +1,5 @@
 - pkg:swift/github.com/vouch-protocol/vouch-swift@0.1.0
 - pkg:swift/github.com/vouch-protocol/vouch-swift@0.1.0%5E%7B%7D
 - pkg:swift/github.com/vouch-protocol/vouch-swift@2.0.0
+- pkg:swift/github.com/vouch-protocol/vouch-swift@4.4.0
+- pkg:swift/github.com/vouch-protocol/vouch-swift@4.4.0%5E%7B%7D
