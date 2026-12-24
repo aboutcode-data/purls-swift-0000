@@ -32,6 +32,7 @@
 - pkg:swift/github.com/lynns-lab/ObservationBridge@v0.16.0
 - pkg:swift/github.com/lynns-lab/ObservationBridge@v0.17.0
 - pkg:swift/github.com/lynns-lab/ObservationBridge@v0.17.1
+- pkg:swift/github.com/lynns-lab/ObservationBridge@v0.17.2
 - pkg:swift/github.com/lynns-lab/ObservationBridge@v0.2.0
 - pkg:swift/github.com/lynns-lab/ObservationBridge@v0.2.1
 - pkg:swift/github.com/lynns-lab/ObservationBridge@v0.2.2

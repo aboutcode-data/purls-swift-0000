@@ -30,6 +30,7 @@
 - pkg:swift/github.com/lynns-lab/ABIBridge@v0.20.6
 - pkg:swift/github.com/lynns-lab/ABIBridge@v0.20.7
 - pkg:swift/github.com/lynns-lab/ABIBridge@v0.21.0
+- pkg:swift/github.com/lynns-lab/ABIBridge@v0.22.0
 - pkg:swift/github.com/lynns-lab/ABIBridge@v0.3.0
 - pkg:swift/github.com/lynns-lab/ABIBridge@v0.4.0
 - pkg:swift/github.com/lynns-lab/ABIBridge@v0.5.0
