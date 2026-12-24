@@ -419,6 +419,8 @@
 - pkg:swift/github.com/smithy-lang/smithy-swift@0.279.0%5E%7B%7D
 - pkg:swift/github.com/smithy-lang/smithy-swift@0.28.0
 - pkg:swift/github.com/smithy-lang/smithy-swift@0.28.0%5E%7B%7D
+- pkg:swift/github.com/smithy-lang/smithy-swift@0.280.0
+- pkg:swift/github.com/smithy-lang/smithy-swift@0.280.0%5E%7B%7D
 - pkg:swift/github.com/smithy-lang/smithy-swift@0.29.0
 - pkg:swift/github.com/smithy-lang/smithy-swift@0.29.0%5E%7B%7D
 - pkg:swift/github.com/smithy-lang/smithy-swift@0.3.0
