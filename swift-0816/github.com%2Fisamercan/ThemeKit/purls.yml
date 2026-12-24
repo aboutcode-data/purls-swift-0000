@@ -55,6 +55,8 @@
 - pkg:swift/github.com/isamercan/ThemeKit@v1.26.0%5E%7B%7D
 - pkg:swift/github.com/isamercan/ThemeKit@v1.26.1
 - pkg:swift/github.com/isamercan/ThemeKit@v1.26.1%5E%7B%7D
+- pkg:swift/github.com/isamercan/ThemeKit@v1.26.2
+- pkg:swift/github.com/isamercan/ThemeKit@v1.26.2%5E%7B%7D
 - pkg:swift/github.com/isamercan/ThemeKit@v1.3.0
 - pkg:swift/github.com/isamercan/ThemeKit@v1.3.0%5E%7B%7D
 - pkg:swift/github.com/isamercan/ThemeKit@v1.4.0
