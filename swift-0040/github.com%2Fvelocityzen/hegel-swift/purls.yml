@@ -22,6 +22,7 @@
 - pkg:swift/github.com/velocityzen/hegel-swift@libhegel-0.52.0
 - pkg:swift/github.com/velocityzen/hegel-swift@libhegel-0.53.0
 - pkg:swift/github.com/velocityzen/hegel-swift@libhegel-0.53.1
+- pkg:swift/github.com/velocityzen/hegel-swift@libhegel-0.53.10
 - pkg:swift/github.com/velocityzen/hegel-swift@libhegel-0.53.2
 - pkg:swift/github.com/velocityzen/hegel-swift@libhegel-0.53.3
 - pkg:swift/github.com/velocityzen/hegel-swift@libhegel-0.53.5
