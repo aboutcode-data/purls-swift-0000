@@ -71,3 +71,4 @@
 - pkg:swift/github.com/sparrowcode/AlertKit@5.1.8
 - pkg:swift/github.com/sparrowcode/AlertKit@5.1.9
 - pkg:swift/github.com/sparrowcode/AlertKit@6.0.0
+- pkg:swift/github.com/sparrowcode/AlertKit@6.0.1
