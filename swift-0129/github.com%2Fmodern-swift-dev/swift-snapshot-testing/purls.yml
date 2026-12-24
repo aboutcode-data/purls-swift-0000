@@ -65,3 +65,5 @@
 - pkg:swift/github.com/modern-swift-dev/swift-snapshot-testing@2.3.1
 - pkg:swift/github.com/modern-swift-dev/swift-snapshot-testing@2.3.2
 - pkg:swift/github.com/modern-swift-dev/swift-snapshot-testing@3.0.0
+- pkg:swift/github.com/modern-swift-dev/swift-snapshot-testing@3.1.0
+- pkg:swift/github.com/modern-swift-dev/swift-snapshot-testing@3.1.0%5E%7B%7D
