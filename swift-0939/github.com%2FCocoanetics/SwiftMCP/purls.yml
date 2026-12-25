@@ -24,6 +24,8 @@
 - pkg:swift/github.com/Cocoanetics/SwiftMCP@v1.17.0%5E%7B%7D
 - pkg:swift/github.com/Cocoanetics/SwiftMCP@v1.17.1
 - pkg:swift/github.com/Cocoanetics/SwiftMCP@v1.17.1%5E%7B%7D
+- pkg:swift/github.com/Cocoanetics/SwiftMCP@v1.18.0
+- pkg:swift/github.com/Cocoanetics/SwiftMCP@v1.18.0%5E%7B%7D
 - pkg:swift/github.com/Cocoanetics/SwiftMCP@v1.2.1
 - pkg:swift/github.com/Cocoanetics/SwiftMCP@v1.4.0
 - pkg:swift/github.com/Cocoanetics/SwiftMCP@v1.4.1
