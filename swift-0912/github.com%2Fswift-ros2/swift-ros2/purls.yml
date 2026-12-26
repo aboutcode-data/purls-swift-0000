@@ -64,3 +64,5 @@
 - pkg:swift/github.com/swift-ros2/swift-ros2@3.3.0-rc.2%5E%7B%7D
 - pkg:swift/github.com/swift-ros2/swift-ros2@3.4.0
 - pkg:swift/github.com/swift-ros2/swift-ros2@3.4.0%5E%7B%7D
+- pkg:swift/github.com/swift-ros2/swift-ros2@3.4.1
+- pkg:swift/github.com/swift-ros2/swift-ros2@3.4.1%5E%7B%7D
