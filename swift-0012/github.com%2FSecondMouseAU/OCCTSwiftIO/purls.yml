@@ -69,6 +69,12 @@
 - pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.14.0%5E%7B%7D
 - pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.14.1
 - pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.14.1%5E%7B%7D
+- pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.15.0
+- pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.15.0%5E%7B%7D
+- pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.16.0
+- pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.16.0%5E%7B%7D
+- pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.17.0
+- pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.17.0%5E%7B%7D
 - pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.2.0
 - pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.3.0
 - pkg:swift/github.com/SecondMouseAU/OCCTSwiftIO@v2.4.0
