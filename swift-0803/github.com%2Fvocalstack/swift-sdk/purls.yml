@@ -3,3 +3,4 @@
 - pkg:swift/github.com/vocalstack/swift-sdk@v2.9.2
 - pkg:swift/github.com/vocalstack/swift-sdk@v2.9.3
 - pkg:swift/github.com/vocalstack/swift-sdk@v2.9.4
+- pkg:swift/github.com/vocalstack/swift-sdk@v2.9.5
