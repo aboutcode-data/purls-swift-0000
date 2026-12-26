@@ -20,6 +20,8 @@
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@4.0.1%5E%7B%7D
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@4.0.2
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@4.0.2%5E%7B%7D
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@4.0.3
+- pkg:swift/github.com/ThorFuchs/Swift-Liquid@4.0.3%5E%7B%7D
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/branch-conformance-render-name-errors
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/branch-q1-tsan-worker-probe
 - pkg:swift/github.com/ThorFuchs/Swift-Liquid@archive/branch-rc1-foundation-regex
