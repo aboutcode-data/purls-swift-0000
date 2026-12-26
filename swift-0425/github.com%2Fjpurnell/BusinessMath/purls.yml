@@ -11,6 +11,8 @@
 - pkg:swift/github.com/jpurnell/BusinessMath@1.0.9
 - pkg:swift/github.com/jpurnell/BusinessMath@1.0.9a
 - pkg:swift/github.com/jpurnell/BusinessMath@1.10.10
+- pkg:swift/github.com/jpurnell/BusinessMath@backup/noncentral-residuals-2026-12-25
+- pkg:swift/github.com/jpurnell/BusinessMath@backup/noncentral-residuals-2026-12-25%5E%7B%7D
 - pkg:swift/github.com/jpurnell/BusinessMath@v.1.40.0
 - pkg:swift/github.com/jpurnell/BusinessMath@v0.1.0-alpha
 - pkg:swift/github.com/jpurnell/BusinessMath@v0.99-beta
