@@ -4316,7 +4316,12 @@
 - pkg:swift/github.com/tuist/tuist@helm%400.723.0
 - pkg:swift/github.com/tuist/tuist@helm%400.724.0
 - pkg:swift/github.com/tuist/tuist@helm%400.725.0
+- pkg:swift/github.com/tuist/tuist@helm%400.726.0
+- pkg:swift/github.com/tuist/tuist@helm%400.727.0
+- pkg:swift/github.com/tuist/tuist@helm%400.728.0
+- pkg:swift/github.com/tuist/tuist@helm%400.729.0
 - pkg:swift/github.com/tuist/tuist@helm%400.73.0
+- pkg:swift/github.com/tuist/tuist@helm%400.730.0
 - pkg:swift/github.com/tuist/tuist@helm%400.74.0
 - pkg:swift/github.com/tuist/tuist@helm%400.75.0
 - pkg:swift/github.com/tuist/tuist@helm%400.76.0
@@ -4702,6 +4707,8 @@
 - pkg:swift/github.com/tuist/tuist@kura%400.62.0-canary.11
 - pkg:swift/github.com/tuist/tuist@kura%400.62.0-canary.12
 - pkg:swift/github.com/tuist/tuist@kura%400.62.0-canary.13
+- pkg:swift/github.com/tuist/tuist@kura%400.62.0-canary.14
+- pkg:swift/github.com/tuist/tuist@kura%400.62.0-canary.15
 - pkg:swift/github.com/tuist/tuist@kura%400.62.0-canary.2
 - pkg:swift/github.com/tuist/tuist@kura%400.62.0-canary.3
 - pkg:swift/github.com/tuist/tuist@kura%400.62.0-canary.4
@@ -4818,6 +4825,7 @@
 - pkg:swift/github.com/tuist/tuist@linux-runner-image%400.51.2
 - pkg:swift/github.com/tuist/tuist@linux-runner-image%400.51.3
 - pkg:swift/github.com/tuist/tuist@linux-runner-image%400.51.4
+- pkg:swift/github.com/tuist/tuist@linux-runner-image%400.51.5
 - pkg:swift/github.com/tuist/tuist@linux-runner-image%400.6.0
 - pkg:swift/github.com/tuist/tuist@linux-runner-image%400.6.1
 - pkg:swift/github.com/tuist/tuist@linux-runner-image%400.7.0
@@ -8219,6 +8227,10 @@
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.19
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.190
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.191
+- pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.192
+- pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.193
+- pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.194
+- pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.195
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.2
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.20
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.21
