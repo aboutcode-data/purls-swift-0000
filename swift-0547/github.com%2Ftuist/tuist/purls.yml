@@ -2473,6 +2473,7 @@
 - pkg:swift/github.com/tuist/tuist@cache-volume%401.14.1
 - pkg:swift/github.com/tuist/tuist@cache-volume%401.14.2
 - pkg:swift/github.com/tuist/tuist@cache-volume%401.15.0
+- pkg:swift/github.com/tuist/tuist@cache-volume%401.15.1
 - pkg:swift/github.com/tuist/tuist@cache-volume%401.2.0
 - pkg:swift/github.com/tuist/tuist@cache-volume%401.2.1
 - pkg:swift/github.com/tuist/tuist@cache-volume%401.3.0
@@ -8213,7 +8214,11 @@
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.185
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.186
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.187
+- pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.188
+- pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.189
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.19
+- pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.190
+- pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.191
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.2
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.20
 - pkg:swift/github.com/tuist/tuist@server%401.364.0-canary.21
