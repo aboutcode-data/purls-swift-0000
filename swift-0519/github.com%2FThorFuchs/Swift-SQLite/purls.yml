@@ -13,3 +13,4 @@
 - pkg:swift/github.com/ThorFuchs/Swift-SQLite@1.7.0
 - pkg:swift/github.com/ThorFuchs/Swift-SQLite@1.7.0%5E%7B%7D
 - pkg:swift/github.com/ThorFuchs/Swift-SQLite@1.8.0
+- pkg:swift/github.com/ThorFuchs/Swift-SQLite@1.9.0
