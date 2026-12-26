@@ -55,6 +55,7 @@
 - pkg:swift/github.com/regulaforensics/RegulaCommon-Swift-Package@9.12.3209-rc
 - pkg:swift/github.com/regulaforensics/RegulaCommon-Swift-Package@9.13.3211-nightly
 - pkg:swift/github.com/regulaforensics/RegulaCommon-Swift-Package@9.13.3212-rc
+- pkg:swift/github.com/regulaforensics/RegulaCommon-Swift-Package@9.13.3213-nightly
 - pkg:swift/github.com/regulaforensics/RegulaCommon-Swift-Package@9.2.1962
 - pkg:swift/github.com/regulaforensics/RegulaCommon-Swift-Package@9.2.1988
 - pkg:swift/github.com/regulaforensics/RegulaCommon-Swift-Package@9.3.2092
