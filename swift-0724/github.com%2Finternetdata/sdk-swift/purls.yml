@@ -60,3 +60,4 @@
 - pkg:swift/github.com/internetdata/sdk-swift@v4.4.2
 - pkg:swift/github.com/internetdata/sdk-swift@v4.4.3
 - pkg:swift/github.com/internetdata/sdk-swift@v4.4.4
+- pkg:swift/github.com/internetdata/sdk-swift@v4.5.0
