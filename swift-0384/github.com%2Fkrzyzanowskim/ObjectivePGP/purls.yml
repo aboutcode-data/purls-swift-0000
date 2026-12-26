@@ -45,5 +45,7 @@
 - pkg:swift/github.com/krzyzanowskim/ObjectivePGP@0.99.4%5E%7B%7D
 - pkg:swift/github.com/krzyzanowskim/ObjectivePGP@1.0
 - pkg:swift/github.com/krzyzanowskim/ObjectivePGP@1.0%5E%7B%7D
+- pkg:swift/github.com/krzyzanowskim/ObjectivePGP@1.1.0
+- pkg:swift/github.com/krzyzanowskim/ObjectivePGP@1.1.0%5E%7B%7D
 - pkg:swift/github.com/krzyzanowskim/ObjectivePGP@privacy0.3.6
 - pkg:swift/github.com/krzyzanowskim/ObjectivePGP@privacy0.3.6%231
