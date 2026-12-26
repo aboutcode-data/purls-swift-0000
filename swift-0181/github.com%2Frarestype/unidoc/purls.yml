@@ -66,6 +66,7 @@
 - pkg:swift/github.com/rarestype/unidoc@0.27.1
 - pkg:swift/github.com/rarestype/unidoc@0.27.2
 - pkg:swift/github.com/rarestype/unidoc@0.27.3
+- pkg:swift/github.com/rarestype/unidoc@0.27.4
 - pkg:swift/github.com/rarestype/unidoc@0.3.0
 - pkg:swift/github.com/rarestype/unidoc@0.3.1
 - pkg:swift/github.com/rarestype/unidoc@0.3.10
