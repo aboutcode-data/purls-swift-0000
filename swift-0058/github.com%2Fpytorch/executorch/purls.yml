@@ -143,6 +143,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26327
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26608
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27112
+- pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27119
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27154
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27227
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27241
