@@ -71,3 +71,5 @@
 - pkg:swift/github.com/ehellyer/Hellfire@4.1.2%5E%7B%7D
 - pkg:swift/github.com/ehellyer/Hellfire@5.0.0
 - pkg:swift/github.com/ehellyer/Hellfire@5.0.0%5E%7B%7D
+- pkg:swift/github.com/ehellyer/Hellfire@6.0.0
+- pkg:swift/github.com/ehellyer/Hellfire@6.0.0%5E%7B%7D
