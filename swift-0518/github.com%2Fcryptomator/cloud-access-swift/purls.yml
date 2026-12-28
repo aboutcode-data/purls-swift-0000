@@ -168,3 +168,5 @@
 - pkg:swift/github.com/cryptomator/cloud-access-swift@5.2.4%5E%7B%7D
 - pkg:swift/github.com/cryptomator/cloud-access-swift@5.3.0
 - pkg:swift/github.com/cryptomator/cloud-access-swift@5.3.0%5E%7B%7D
+- pkg:swift/github.com/cryptomator/cloud-access-swift@6.0.0
+- pkg:swift/github.com/cryptomator/cloud-access-swift@6.0.0%5E%7B%7D
