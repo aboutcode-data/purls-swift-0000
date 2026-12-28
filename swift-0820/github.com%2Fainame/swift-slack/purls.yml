@@ -58,4 +58,6 @@
 - pkg:swift/github.com/ainame/swift-slack@2027.1.0-beta.7%5E%7B%7D
 - pkg:swift/github.com/ainame/swift-slack@2027.1.0-beta.8
 - pkg:swift/github.com/ainame/swift-slack@2027.1.0-beta.8%5E%7B%7D
+- pkg:swift/github.com/ainame/swift-slack@2027.1.0-beta.9
+- pkg:swift/github.com/ainame/swift-slack@2027.1.0-beta.9%5E%7B%7D
 - pkg:swift/github.com/ainame/swift-slack@v0.1.0
