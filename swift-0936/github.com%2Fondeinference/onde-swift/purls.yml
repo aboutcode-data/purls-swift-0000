@@ -51,3 +51,5 @@
 - pkg:swift/github.com/ondeinference/onde-swift@1.7.0%5E%7B%7D
 - pkg:swift/github.com/ondeinference/onde-swift@1.8.0
 - pkg:swift/github.com/ondeinference/onde-swift@1.8.0%5E%7B%7D
+- pkg:swift/github.com/ondeinference/onde-swift@1.9.0
+- pkg:swift/github.com/ondeinference/onde-swift@1.9.0%5E%7B%7D
