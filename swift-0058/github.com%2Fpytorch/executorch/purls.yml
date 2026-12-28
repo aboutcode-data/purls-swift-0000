@@ -142,12 +142,12 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/24677
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26327
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/26608
-- pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27112
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27119
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27154
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27227
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27241
 - pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27250
+- pkg:swift/github.com/pytorch/executorch@ciflow/cuda/27369
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/10955
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/23359
 - pkg:swift/github.com/pytorch/executorch@ciflow/docker/23504
