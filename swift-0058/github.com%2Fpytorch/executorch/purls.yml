@@ -403,6 +403,7 @@
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/500849ba5bd2e425a14d379157b87bb2d7c91d4a
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/5027c37e95d906a3b38d863d08d17b2c9308fa6a
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/50529eed0a2fc99eeaba294d7b3920f37802d054
+- pkg:swift/github.com/pytorch/executorch@ciflow/trunk/50b052eb73620e61efec60a37be9e9b47197dd87
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/5343f204e5ada67d82cb3b32423c3623bb894a32
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/534fd1b97ac699aa51ea6920bbfba943e0c91106
 - pkg:swift/github.com/pytorch/executorch@ciflow/trunk/53c79ede3fe4659b0a43e195562a76af2074b74a
