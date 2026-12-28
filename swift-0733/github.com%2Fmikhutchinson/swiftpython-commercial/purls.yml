@@ -1,4 +1,6 @@
+- pkg:swift/github.com/mikhutchinson/swiftpython-commercial@ios-v0.1.0
 - pkg:swift/github.com/mikhutchinson/swiftpython-commercial@ios-v0.1.0-preview.1
+- pkg:swift/github.com/mikhutchinson/swiftpython-commercial@ios-v0.1.0-preview.10
 - pkg:swift/github.com/mikhutchinson/swiftpython-commercial@ios-v0.1.0-preview.2
 - pkg:swift/github.com/mikhutchinson/swiftpython-commercial@ios-v0.1.0-preview.3
 - pkg:swift/github.com/mikhutchinson/swiftpython-commercial@ios-v0.1.0-preview.4
@@ -100,3 +102,5 @@
 - pkg:swift/github.com/mikhutchinson/swiftpython-commercial@v0.7.0-preview.1.7
 - pkg:swift/github.com/mikhutchinson/swiftpython-commercial@v0.7.1
 - pkg:swift/github.com/mikhutchinson/swiftpython-commercial@v0.7.2
+- pkg:swift/github.com/mikhutchinson/swiftpython-commercial@v0.8.0
+- pkg:swift/github.com/mikhutchinson/swiftpython-commercial@v0.8.1
