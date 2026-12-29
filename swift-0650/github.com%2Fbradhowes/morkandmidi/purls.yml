@@ -41,3 +41,7 @@
 - pkg:swift/github.com/bradhowes/morkandmidi@6.2.0%5E%7B%7D
 - pkg:swift/github.com/bradhowes/morkandmidi@6.3.0
 - pkg:swift/github.com/bradhowes/morkandmidi@6.3.0%5E%7B%7D
+- pkg:swift/github.com/bradhowes/morkandmidi@6.3.1
+- pkg:swift/github.com/bradhowes/morkandmidi@6.3.1%5E%7B%7D
+- pkg:swift/github.com/bradhowes/morkandmidi@7.0.0
+- pkg:swift/github.com/bradhowes/morkandmidi@7.0.0%5E%7B%7D
