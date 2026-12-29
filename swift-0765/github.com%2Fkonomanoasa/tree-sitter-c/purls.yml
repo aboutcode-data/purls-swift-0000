@@ -1,4 +1,5 @@
 - pkg:swift/github.com/konomanoasa/tree-sitter-c@v0.10.0
+- pkg:swift/github.com/konomanoasa/tree-sitter-c@v0.11.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-c@v0.2.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-c@v0.3.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-c@v0.4.0
