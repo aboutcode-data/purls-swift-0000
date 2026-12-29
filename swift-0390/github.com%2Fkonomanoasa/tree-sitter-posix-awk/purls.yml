@@ -27,6 +27,7 @@
 - pkg:swift/github.com/konomanoasa/tree-sitter-posix-awk@v0.26.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-posix-awk@v0.27.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-posix-awk@v0.27.1
+- pkg:swift/github.com/konomanoasa/tree-sitter-posix-awk@v0.28.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-posix-awk@v0.3.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-posix-awk@v0.4.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-posix-awk@v0.5.0
