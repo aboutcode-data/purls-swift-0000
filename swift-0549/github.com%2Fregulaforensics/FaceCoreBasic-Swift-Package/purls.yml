@@ -12,8 +12,6 @@
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.3.2543
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.3.2550
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.4.2746
-- pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.5.2819-nightly
-- pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.5.2820-nightly
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.5.2821-rc
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.5.2831-nightly
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.5.2832-rc
@@ -101,3 +99,4 @@
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.2997-nightly
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.2998-nightly
 - pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.2999-rc
+- pkg:swift/github.com/regulaforensics/FaceCoreBasic-Swift-Package@8.6.3001-nightly
