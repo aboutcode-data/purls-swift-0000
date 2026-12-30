@@ -1755,6 +1755,7 @@
 - pkg:swift/github.com/tuist/tuist@4.222.0-rc.2
 - pkg:swift/github.com/tuist/tuist@4.222.0-rc.3
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.1
+- pkg:swift/github.com/tuist/tuist@4.223.0-canary.10
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.2
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.3
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.4
