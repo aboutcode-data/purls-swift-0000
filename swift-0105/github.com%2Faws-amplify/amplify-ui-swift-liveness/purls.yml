@@ -231,3 +231,5 @@
 - pkg:swift/github.com/aws-amplify/amplify-ui-swift-liveness@1.6.1-unstable.3%5E%7B%7D
 - pkg:swift/github.com/aws-amplify/amplify-ui-swift-liveness@1.7.0
 - pkg:swift/github.com/aws-amplify/amplify-ui-swift-liveness@1.7.0%5E%7B%7D
+- pkg:swift/github.com/aws-amplify/amplify-ui-swift-liveness@1.7.1-unstable.0
+- pkg:swift/github.com/aws-amplify/amplify-ui-swift-liveness@1.7.1-unstable.0%5E%7B%7D
