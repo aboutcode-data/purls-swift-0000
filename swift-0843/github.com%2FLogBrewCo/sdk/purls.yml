@@ -5,6 +5,8 @@
 - pkg:swift/github.com/LogBrewCo/sdk@c/logbrew-c/v0.2.1%5E%7B%7D
 - pkg:swift/github.com/LogBrewCo/sdk@c/logbrew-c/v0.2.2
 - pkg:swift/github.com/LogBrewCo/sdk@c/logbrew-c/v0.2.2%5E%7B%7D
+- pkg:swift/github.com/LogBrewCo/sdk@c/logbrew-c/v0.2.3
+- pkg:swift/github.com/LogBrewCo/sdk@c/logbrew-c/v0.2.3%5E%7B%7D
 - pkg:swift/github.com/LogBrewCo/sdk@co.logbrew.unity/v0.1.0
 - pkg:swift/github.com/LogBrewCo/sdk@co.logbrew.unity/v0.1.1
 - pkg:swift/github.com/LogBrewCo/sdk@co.logbrew.unity/v0.1.1%5E%7B%7D
@@ -24,6 +26,8 @@
 - pkg:swift/github.com/LogBrewCo/sdk@cpp/logbrew-cpp/v0.2.2%5E%7B%7D
 - pkg:swift/github.com/LogBrewCo/sdk@cpp/logbrew-cpp/v0.2.3
 - pkg:swift/github.com/LogBrewCo/sdk@cpp/logbrew-cpp/v0.2.3%5E%7B%7D
+- pkg:swift/github.com/LogBrewCo/sdk@cpp/logbrew-cpp/v0.2.4
+- pkg:swift/github.com/LogBrewCo/sdk@cpp/logbrew-cpp/v0.2.4%5E%7B%7D
 - pkg:swift/github.com/LogBrewCo/sdk@dotnet/logbrew-aspnetcore/v0.1.1
 - pkg:swift/github.com/LogBrewCo/sdk@dotnet/logbrew-dotnet/v0.1.11
 - pkg:swift/github.com/LogBrewCo/sdk@dotnet/logbrew-opentelemetry/v0.1.1
