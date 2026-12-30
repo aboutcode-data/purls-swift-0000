@@ -1,1 +1,5 @@
 - pkg:swift/github.com/cayde-6/TinyASRSwift@v0.1.0
+- pkg:swift/github.com/cayde-6/TinyASRSwift@v0.2.0
+- pkg:swift/github.com/cayde-6/TinyASRSwift@v0.2.0%5E%7B%7D
+- pkg:swift/github.com/cayde-6/TinyASRSwift@v0.3.0
+- pkg:swift/github.com/cayde-6/TinyASRSwift@v0.3.0%5E%7B%7D
