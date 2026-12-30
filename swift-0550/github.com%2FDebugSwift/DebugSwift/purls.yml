@@ -304,6 +304,10 @@
 - pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.12
 - pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.13
 - pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.14
+- pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.15
+- pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.16
+- pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.17
+- pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.18
 - pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.2
 - pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.3
 - pkg:swift/github.com/DebugSwift/DebugSwift@rc-1.22.4
