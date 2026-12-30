@@ -43,3 +43,5 @@
 - pkg:swift/github.com/huggingface/AnyLanguageModel@1.5.1
 - pkg:swift/github.com/huggingface/AnyLanguageModel@1.5.2
 - pkg:swift/github.com/huggingface/AnyLanguageModel@1.5.3
+- pkg:swift/github.com/huggingface/AnyLanguageModel@1.6.0
+- pkg:swift/github.com/huggingface/AnyLanguageModel@1.6.1
