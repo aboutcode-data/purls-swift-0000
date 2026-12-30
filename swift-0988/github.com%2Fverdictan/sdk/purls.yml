@@ -1,0 +1,5 @@
+- pkg:swift/github.com/verdictan/sdk@go/v0.1.0
+- pkg:swift/github.com/verdictan/sdk@go/v0.1.1
+- pkg:swift/github.com/verdictan/sdk@v0.1.0
+- pkg:swift/github.com/verdictan/sdk@v0.1.1
+- pkg:swift/github.com/verdictan/sdk@v0.1.2
