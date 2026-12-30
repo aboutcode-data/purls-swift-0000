@@ -114,3 +114,5 @@
 - pkg:swift/github.com/Nodibell/SwiftSci@v4.0.0%5E%7B%7D
 - pkg:swift/github.com/Nodibell/SwiftSci@v4.0.0-rc.1
 - pkg:swift/github.com/Nodibell/SwiftSci@v4.0.0-rc.1%5E%7B%7D
+- pkg:swift/github.com/Nodibell/SwiftSci@v4.1.0
+- pkg:swift/github.com/Nodibell/SwiftSci@v4.1.0%5E%7B%7D
