@@ -1756,6 +1756,7 @@
 - pkg:swift/github.com/tuist/tuist@4.222.0-rc.3
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.1
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.10
+- pkg:swift/github.com/tuist/tuist@4.223.0-canary.11
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.2
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.3
 - pkg:swift/github.com/tuist/tuist@4.223.0-canary.4
@@ -4376,6 +4377,7 @@
 - pkg:swift/github.com/tuist/tuist@helm%400.731.6
 - pkg:swift/github.com/tuist/tuist@helm%400.731.7
 - pkg:swift/github.com/tuist/tuist@helm%400.731.8
+- pkg:swift/github.com/tuist/tuist@helm%400.731.9
 - pkg:swift/github.com/tuist/tuist@helm%400.74.0
 - pkg:swift/github.com/tuist/tuist@helm%400.75.0
 - pkg:swift/github.com/tuist/tuist@helm%400.76.0
@@ -4913,6 +4915,7 @@
 - pkg:swift/github.com/tuist/tuist@noora%400.101.3
 - pkg:swift/github.com/tuist/tuist@noora%400.102.0
 - pkg:swift/github.com/tuist/tuist@noora%400.102.1
+- pkg:swift/github.com/tuist/tuist@noora%400.102.2
 - pkg:swift/github.com/tuist/tuist@noora%400.76.0
 - pkg:swift/github.com/tuist/tuist@noora%400.77.0
 - pkg:swift/github.com/tuist/tuist@noora%400.77.1
@@ -8478,7 +8481,10 @@
 - pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.65
 - pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.66
 - pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.67
+- pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.68
+- pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.69
 - pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.7
+- pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.70
 - pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.8
 - pkg:swift/github.com/tuist/tuist@server%401.365.0-canary.9
 - pkg:swift/github.com/tuist/tuist@server%401.37.0
