@@ -64,3 +64,4 @@
 - pkg:swift/github.com/request-dl/request-dl-nio@4.5.7
 - pkg:swift/github.com/request-dl/request-dl-nio@4.5.8
 - pkg:swift/github.com/request-dl/request-dl-nio@4.6.0
+- pkg:swift/github.com/request-dl/request-dl-nio@4.6.1
