@@ -2,6 +2,7 @@
 - pkg:swift/github.com/konomanoasa/tree-sitter-gitignore@v0.10.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-gitignore@v0.10.1
 - pkg:swift/github.com/konomanoasa/tree-sitter-gitignore@v0.11.0
+- pkg:swift/github.com/konomanoasa/tree-sitter-gitignore@v0.11.1
 - pkg:swift/github.com/konomanoasa/tree-sitter-gitignore@v0.2.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-gitignore@v0.3.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-gitignore@v0.3.1

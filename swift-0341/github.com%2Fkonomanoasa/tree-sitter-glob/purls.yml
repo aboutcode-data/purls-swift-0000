@@ -5,3 +5,4 @@
 - pkg:swift/github.com/konomanoasa/tree-sitter-glob@v0.4.2
 - pkg:swift/github.com/konomanoasa/tree-sitter-glob@v0.5.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-glob@v0.6.0
+- pkg:swift/github.com/konomanoasa/tree-sitter-glob@v0.6.1
