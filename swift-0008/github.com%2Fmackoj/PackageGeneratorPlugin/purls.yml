@@ -31,3 +31,4 @@
 - pkg:swift/github.com/mackoj/PackageGeneratorPlugin@1.0.8
 - pkg:swift/github.com/mackoj/PackageGeneratorPlugin@1.1.0
 - pkg:swift/github.com/mackoj/PackageGeneratorPlugin@1.2.0
+- pkg:swift/github.com/mackoj/PackageGeneratorPlugin@1.3.0

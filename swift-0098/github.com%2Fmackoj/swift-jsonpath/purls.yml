@@ -10,3 +10,4 @@
 - pkg:swift/github.com/mackoj/swift-jsonpath@1.0.0-rc.2
 - pkg:swift/github.com/mackoj/swift-jsonpath@1.0.0-rc.2%5E%7B%7D
 - pkg:swift/github.com/mackoj/swift-jsonpath@1.0.1
+- pkg:swift/github.com/mackoj/swift-jsonpath@1.0.2
