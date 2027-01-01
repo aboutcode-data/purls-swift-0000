@@ -9,6 +9,7 @@
 - pkg:swift/github.com/AppTelepath/AppTelepath-iOS@3.10.0
 - pkg:swift/github.com/AppTelepath/AppTelepath-iOS@3.11.0
 - pkg:swift/github.com/AppTelepath/AppTelepath-iOS@3.11.1
+- pkg:swift/github.com/AppTelepath/AppTelepath-iOS@3.11.2
 - pkg:swift/github.com/AppTelepath/AppTelepath-iOS@3.2.0
 - pkg:swift/github.com/AppTelepath/AppTelepath-iOS@3.3.0
 - pkg:swift/github.com/AppTelepath/AppTelepath-iOS@3.3.0%5E%7B%7D
