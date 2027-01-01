@@ -23,6 +23,9 @@
 - pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.2.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.2.0%5E%7B%7D
 - pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.20.0
+- pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.21.0
+- pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.22.0
+- pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.22.1
 - pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.3.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.4.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-regex@v0.5.0

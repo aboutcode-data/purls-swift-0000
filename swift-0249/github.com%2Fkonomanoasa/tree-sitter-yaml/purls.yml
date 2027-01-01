@@ -11,6 +11,9 @@
 - pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.13.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.13.1
 - pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.14.0
+- pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.14.1
+- pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.14.2
+- pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.14.3
 - pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.2.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.3.0
 - pkg:swift/github.com/konomanoasa/tree-sitter-yaml@v0.4.0
