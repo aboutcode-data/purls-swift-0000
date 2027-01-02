@@ -1,3 +1,9 @@
+- pkg:swift/github.com/ProjectFlora/SlimBridge@codeql/analyzed/actions
+- pkg:swift/github.com/ProjectFlora/SlimBridge@codeql/analyzed/c-cpp
+- pkg:swift/github.com/ProjectFlora/SlimBridge@codeql/analyzed/javascript-typescript
+- pkg:swift/github.com/ProjectFlora/SlimBridge@codeql/analyzed/python
+- pkg:swift/github.com/ProjectFlora/SlimBridge@codeql/analyzed/ruby
+- pkg:swift/github.com/ProjectFlora/SlimBridge@codeql/analyzed/swift
 - pkg:swift/github.com/ProjectFlora/SlimBridge@js-v0.1.0
 - pkg:swift/github.com/ProjectFlora/SlimBridge@js-v0.1.0%5E%7B%7D
 - pkg:swift/github.com/ProjectFlora/SlimBridge@js-v0.1.1
