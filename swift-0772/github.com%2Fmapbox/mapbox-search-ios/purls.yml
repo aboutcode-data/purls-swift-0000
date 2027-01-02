@@ -517,6 +517,8 @@
 - pkg:swift/github.com/mapbox/mapbox-search-ios@2.38.0-rc.1%5E%7B%7D
 - pkg:swift/github.com/mapbox/mapbox-search-ios@2.39.0-SNAPSHOT-01-01--01-24.git-f29443f
 - pkg:swift/github.com/mapbox/mapbox-search-ios@2.39.0-SNAPSHOT-01-01--01-24.git-f29443f%5E%7B%7D
+- pkg:swift/github.com/mapbox/mapbox-search-ios@2.39.0-SNAPSHOT-01-02--01-23.git-625fd77
+- pkg:swift/github.com/mapbox/mapbox-search-ios@2.39.0-SNAPSHOT-01-02--01-23.git-625fd77%5E%7B%7D
 - pkg:swift/github.com/mapbox/mapbox-search-ios@2.39.0-SNAPSHOT-12-14--11-20.git-ad7788f
 - pkg:swift/github.com/mapbox/mapbox-search-ios@2.39.0-SNAPSHOT-12-14--11-20.git-ad7788f%5E%7B%7D
 - pkg:swift/github.com/mapbox/mapbox-search-ios@2.39.0-SNAPSHOT-12-15--01-29.git-1716273
