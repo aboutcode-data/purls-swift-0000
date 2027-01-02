@@ -144,6 +144,8 @@
 - pkg:swift/github.com/SwiftTUI/swift-tui@1.0.0-alpha.10%5E%7B%7D
 - pkg:swift/github.com/SwiftTUI/swift-tui@1.0.0-alpha.11
 - pkg:swift/github.com/SwiftTUI/swift-tui@1.0.0-alpha.11%5E%7B%7D
+- pkg:swift/github.com/SwiftTUI/swift-tui@1.0.0-alpha.12
+- pkg:swift/github.com/SwiftTUI/swift-tui@1.0.0-alpha.12%5E%7B%7D
 - pkg:swift/github.com/SwiftTUI/swift-tui@1.0.0-alpha.2
 - pkg:swift/github.com/SwiftTUI/swift-tui@1.0.0-alpha.2%5E%7B%7D
 - pkg:swift/github.com/SwiftTUI/swift-tui@1.0.0-alpha.3

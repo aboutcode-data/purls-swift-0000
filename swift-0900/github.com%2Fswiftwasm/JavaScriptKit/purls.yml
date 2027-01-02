@@ -98,6 +98,7 @@
 - pkg:swift/github.com/swiftwasm/JavaScriptKit@0.65.0
 - pkg:swift/github.com/swiftwasm/JavaScriptKit@0.66.0
 - pkg:swift/github.com/swiftwasm/JavaScriptKit@0.67.0
+- pkg:swift/github.com/swiftwasm/JavaScriptKit@0.68.0
 - pkg:swift/github.com/swiftwasm/JavaScriptKit@0.7.0
 - pkg:swift/github.com/swiftwasm/JavaScriptKit@0.7.1
 - pkg:swift/github.com/swiftwasm/JavaScriptKit@0.7.2
